@@ -1898,18 +1898,6 @@
         "Mega Hyper Rare": 0.0008
       }
     },
-    "ME01: Mega Evolution": {
-      "confidence": "measured",
-      "sample": "5,000 packs opened by the TCGplayer Authentication Center",
-      "source": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Mega-Evolution-Pull-Rates/40cbeedc-21ce-473b-aef1-74e3969d9f91/",
-      "rates": {
-        "Double Rare (ex)": 0.2091,
-        "Ultra Rare": 0.0823,
-        "Illustration Rare": 0.10890000000000001,
-        "Special Illustration Rare": 0.009899999999999999,
-        "Mega Hyper Rare": 0.0008
-      }
-    },
     "SV10: Destined Rivals": {
       "confidence": "measured",
       "sample": "8,000 packs opened by the TCGplayer Authentication Center",
@@ -1974,79 +1962,6 @@
         "Hyper / Mega Hyper Rare": 0.0053
       }
     },
-    "SV07: Stellar Crown": {
-      "confidence": "measured",
-      "sample": "8,000 packs opened by the TCGplayer Authentication Center",
-      "source": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Stellar-Crown-Pull-Rates/2c0743dd-dbd0-4504-9ff8-be5a72dd04d1/",
-      "rates": {
-        "Double Rare (ex)": 0.16899999999999998,
-        "Ultra Rare": 0.0675,
-        "ACE SPEC Rare": 0.049400000000000006,
-        "Illustration Rare": 0.0779,
-        "Special Illustration Rare": 0.0111,
-        "Hyper / Mega Hyper Rare": 0.0073
-      }
-    },
-    "SWSH07: Evolving Skies": {
-      "confidence": "measured",
-      "sample": "8,000 packs opened by the TCGplayer Authentication Center",
-      "source": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Evolving-Skies-Pull-Rates/6a743d7b-e5ee-4fd6-9d18-64a636990e8c/",
-      "rates": {
-        "Ultra Rare (V / VMAX / full art)": 0.2034,
-        "Secret / Rainbow / Gold": 0.0175
-      }
-    },
-    "SV06: Twilight Masquerade": {
-      "confidence": "measured",
-      "sample": "8,000 packs opened by the TCGplayer Authentication Center",
-      "source": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Twilight-Masquerade-Pull-Rates/f3eea967-e5fb-4108-8655-bb1c89587628/",
-      "rates": {
-        "Double Rare (ex)": 0.1693,
-        "Ultra Rare": 0.0661,
-        "ACE SPEC Rare": 0.0506,
-        "Illustration Rare": 0.07730000000000001,
-        "Special Illustration Rare": 0.011699999999999999,
-        "Hyper / Mega Hyper Rare": 0.0068000000000000005
-      }
-    },
-    "SV05: Temporal Forces": {
-      "confidence": "measured",
-      "sample": "8,000 packs opened by the TCGplayer Authentication Center",
-      "source": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Temporal-Forces-Pull-Rates/28c0ad22-00a4-428f-b22d-e7fee9ec50bc/",
-      "rates": {
-        "Double Rare (ex)": 0.16829999999999998,
-        "Ultra Rare": 0.0667,
-        "ACE SPEC Rare": 0.05,
-        "Illustration Rare": 0.07719999999999999,
-        "Special Illustration Rare": 0.011699999999999999,
-        "Hyper / Mega Hyper Rare": 0.0072
-      }
-    },
-    "SV: Paldean Fates": {
-      "confidence": "measured",
-      "sample": "1,500 packs opened by the TCGplayer Authentication Center",
-      "source": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Paldean-Fates-Pull-Rates/23de3e93-0d0f-4ae0-abc4-13664f3001a3/",
-      "rates": {
-        "Double Rare (ex)": 0.1589,
-        "Ultra Rare": 0.0661,
-        "Shiny / other chase": 0.07719999999999999,
-        "Illustration Rare": 0.0722,
-        "Special Illustration Rare": 0.0172,
-        "Hyper / Mega Hyper Rare": 0.0161
-      }
-    },
-    "SV04: Paradox Rift": {
-      "confidence": "measured",
-      "sample": "8,000 packs opened by the TCGplayer Authentication Center",
-      "source": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Paradox-Rift-Pull-Rates/0b5fb648-38fc-4f61-a6af-57c2737b4a48/",
-      "rates": {
-        "Double Rare (ex)": 0.1557,
-        "Ultra Rare": 0.0664,
-        "Illustration Rare": 0.077,
-        "Special Illustration Rare": 0.021099999999999997,
-        "Hyper / Mega Hyper Rare": 0.012199999999999999
-      }
-    },
     "SV: Scarlet & Violet 151": {
       "confidence": "measured",
       "sample": "1,500 packs opened by the TCGplayer Authentication Center",
@@ -2059,40 +1974,278 @@
         "Hyper / Mega Hyper Rare": 0.0194
       }
     },
-    "SV03: Obsidian Flames": {
-      "confidence": "measured",
-      "sample": "8,000 packs opened by the TCGplayer Authentication Center",
-      "source": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Obsidian-Flames-Pull-Rates/e2a66999-a7b5-4621-9765-c9a132e04bd2/",
+    "OP01: Romance Dawn": {
+      "manual": true,
+      "confidence": "estimated",
+      "sample": "derived from how a sealed case is collated — 12 boxes, each with known guaranteed hits — rather than from counted packs",
+      "source": "https://www.tcgtrading.cards/one-piece-tcg/sets/op01/box-ev",
+      "note": "Chase rates for OP01 read off the case collation: a case is 12 boxes of 24 packs, and the guaranteed hits per box fix how many of each turn up. Bandai publishes no odds, so this is the nearest thing to a structural figure. The common, uncommon and rare lines are still era estimates.",
       "rates": {
-        "Double Rare (ex)": 0.1361,
-        "Ultra Rare": 0.0663,
-        "Illustration Rare": 0.076,
-        "Special Illustration Rare": 0.0313,
-        "Hyper / Mega Hyper Rare": 0.0192
+        "Manga rare": 0.000868,
+        "Alt-art Leader": 0.013889,
+        "Secret Rare": 0.027778,
+        "Alternate art (not Leader)": 0.055556,
+        "Super Rare": 0.291667
       }
     },
-    "SV02: Paldea Evolved": {
-      "confidence": "measured",
-      "sample": "8,000 packs opened by the TCGplayer Authentication Center",
-      "source": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Paldea-Evolved-Pull-Rates/1b7d3e70-9542-4a50-8692-1661e2316521/",
+    "OP02: Paramount War": {
+      "manual": true,
+      "confidence": "estimated",
+      "sample": "derived from how a sealed case is collated — 12 boxes, each with known guaranteed hits — rather than from counted packs",
+      "source": "https://www.tcgtrading.cards/one-piece-tcg/sets/op02/box-ev",
+      "note": "Chase rates for OP02 read off the case collation: a case is 12 boxes of 24 packs, and the guaranteed hits per box fix how many of each turn up. Bandai publishes no odds, so this is the nearest thing to a structural figure. The common, uncommon and rare lines are still era estimates.",
       "rates": {
-        "Double Rare (ex)": 0.13720000000000002,
-        "Ultra Rare": 0.0664,
-        "Illustration Rare": 0.077,
-        "Special Illustration Rare": 0.0317,
-        "Hyper / Mega Hyper Rare": 0.0176
+        "Manga rare": 0.000868,
+        "Special art (SP)": 0.006944,
+        "Alt-art Leader": 0.013889,
+        "Secret Rare": 0.027778,
+        "Alternate art (not Leader)": 0.055556,
+        "Super Rare": 0.291667
       }
     },
-    "SV01: Scarlet & Violet Base Set": {
-      "confidence": "measured",
-      "sample": "8,000 packs opened by the TCGplayer Authentication Center",
-      "source": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Scarlet-%26-Violet-Pull-Rates/a7702fce-dd64-4a58-beb1-0f871c853215/",
+    "OP03: Pillars of Strength": {
+      "manual": true,
+      "confidence": "estimated",
+      "sample": "derived from how a sealed case is collated — 12 boxes, each with known guaranteed hits — rather than from counted packs",
+      "source": "https://www.tcgtrading.cards/one-piece-tcg/sets/op03/box-ev",
+      "note": "Chase rates for OP03 read off the case collation: a case is 12 boxes of 24 packs, and the guaranteed hits per box fix how many of each turn up. Bandai publishes no odds, so this is the nearest thing to a structural figure. The common, uncommon and rare lines are still era estimates.",
       "rates": {
-        "Double Rare (ex)": 0.1376,
-        "Ultra Rare": 0.06570000000000001,
-        "Illustration Rare": 0.0767,
-        "Special Illustration Rare": 0.0315,
-        "Hyper / Mega Hyper Rare": 0.018500000000000003
+        "Manga rare": 0.000868,
+        "Special art (SP)": 0.006944,
+        "Alt-art Leader": 0.013889,
+        "Secret Rare": 0.027778,
+        "Alternate art (not Leader)": 0.055556,
+        "Super Rare": 0.291667
+      }
+    },
+    "OP04: Kingdoms of Intrigue": {
+      "manual": true,
+      "confidence": "estimated",
+      "sample": "derived from how a sealed case is collated — 12 boxes, each with known guaranteed hits — rather than from counted packs",
+      "source": "https://www.tcgtrading.cards/one-piece-tcg/sets/op04/box-ev",
+      "note": "Chase rates for OP04 read off the case collation: a case is 12 boxes of 24 packs, and the guaranteed hits per box fix how many of each turn up. Bandai publishes no odds, so this is the nearest thing to a structural figure. The common, uncommon and rare lines are still era estimates.",
+      "rates": {
+        "Manga rare": 0.000868,
+        "Special art (SP)": 0.006944,
+        "Alt-art Leader": 0.013889,
+        "Secret Rare": 0.027778,
+        "Alternate art (not Leader)": 0.055556,
+        "Super Rare": 0.291667
+      }
+    },
+    "OP05: Awakening of the New Era": {
+      "manual": true,
+      "confidence": "estimated",
+      "sample": "derived from how a sealed case is collated — 12 boxes, each with known guaranteed hits — rather than from counted packs",
+      "source": "https://www.tcgtrading.cards/one-piece-tcg/sets/op05/box-ev",
+      "note": "Chase rates for OP05 read off the case collation: a case is 12 boxes of 24 packs, and the guaranteed hits per box fix how many of each turn up. Bandai publishes no odds, so this is the nearest thing to a structural figure. The common, uncommon and rare lines are still era estimates.",
+      "rates": {
+        "Manga rare": 0.000868,
+        "Special art (SP)": 0.006944,
+        "Alt-art Leader": 0.013889,
+        "Secret Rare": 0.027778,
+        "Alternate art (not Leader)": 0.055556,
+        "Super Rare": 0.291667
+      }
+    },
+    "OP06: Wings of the Captain": {
+      "manual": true,
+      "confidence": "estimated",
+      "sample": "derived from how a sealed case is collated — 12 boxes, each with known guaranteed hits — rather than from counted packs",
+      "source": "https://www.tcgtrading.cards/one-piece-tcg/sets/op06/box-ev",
+      "note": "Chase rates for OP06 read off the case collation: a case is 12 boxes of 24 packs, and the guaranteed hits per box fix how many of each turn up. Bandai publishes no odds, so this is the nearest thing to a structural figure. The common, uncommon and rare lines are still era estimates.",
+      "rates": {
+        "Manga rare": 0.000868,
+        "Special art (SP)": 0.006944,
+        "Alt-art Leader": 0.013889,
+        "Secret Rare": 0.027778,
+        "Alternate art (not Leader)": 0.055556,
+        "Super Rare": 0.291667
+      }
+    },
+    "OP07: 500 Years in the Future": {
+      "manual": true,
+      "confidence": "estimated",
+      "sample": "derived from how a sealed case is collated — 12 boxes, each with known guaranteed hits — rather than from counted packs",
+      "source": "https://www.tcgtrading.cards/one-piece-tcg/sets/op07/box-ev",
+      "note": "Chase rates for OP07 read off the case collation: a case is 12 boxes of 24 packs, and the guaranteed hits per box fix how many of each turn up. Bandai publishes no odds, so this is the nearest thing to a structural figure. The common, uncommon and rare lines are still era estimates.",
+      "rates": {
+        "Manga rare": 0.000868,
+        "Special art (SP)": 0.006944,
+        "Alt-art Leader": 0.013889,
+        "Secret Rare": 0.027778,
+        "Alternate art (not Leader)": 0.055556,
+        "Super Rare": 0.291667
+      }
+    },
+    "OP08: Two Legends": {
+      "manual": true,
+      "confidence": "estimated",
+      "sample": "derived from how a sealed case is collated — 12 boxes, each with known guaranteed hits — rather than from counted packs",
+      "source": "https://www.tcgtrading.cards/one-piece-tcg/sets/op08/box-ev",
+      "note": "Chase rates for OP08 read off the case collation: a case is 12 boxes of 24 packs, and the guaranteed hits per box fix how many of each turn up. Bandai publishes no odds, so this is the nearest thing to a structural figure. The common, uncommon and rare lines are still era estimates.",
+      "rates": {
+        "Manga rare": 0.000868,
+        "Special art (SP)": 0.006944,
+        "Alt-art Leader": 0.013889,
+        "Secret Rare": 0.027778,
+        "Alternate art (not Leader)": 0.055556,
+        "Super Rare": 0.291667
+      }
+    },
+    "OP09: Emperors in the New World": {
+      "manual": true,
+      "confidence": "estimated",
+      "sample": "derived from how a sealed case is collated — 12 boxes, each with known guaranteed hits — rather than from counted packs",
+      "source": "https://www.tcgtrading.cards/one-piece-tcg/sets/op09/box-ev",
+      "note": "Chase rates for OP09 read off the case collation: a case is 12 boxes of 24 packs, and the guaranteed hits per box fix how many of each turn up. Bandai publishes no odds, so this is the nearest thing to a structural figure. The common, uncommon and rare lines are still era estimates.",
+      "rates": {
+        "Manga rare": 0.000868,
+        "Special art (SP)": 0.006944,
+        "Alt-art Leader": 0.013889,
+        "Secret Rare": 0.027778,
+        "Alternate art (not Leader)": 0.055556,
+        "Super Rare": 0.291667
+      }
+    },
+    "OP10: Royal Blood": {
+      "manual": true,
+      "confidence": "estimated",
+      "sample": "derived from how a sealed case is collated — 12 boxes, each with known guaranteed hits — rather than from counted packs",
+      "source": "https://www.tcgtrading.cards/one-piece-tcg/sets/op10/box-ev",
+      "note": "Chase rates for OP10 read off the case collation: a case is 12 boxes of 24 packs, and the guaranteed hits per box fix how many of each turn up. Bandai publishes no odds, so this is the nearest thing to a structural figure. The common, uncommon and rare lines are still era estimates.",
+      "rates": {
+        "Manga rare": 0.000868,
+        "Special art (SP)": 0.006944,
+        "Alt-art Leader": 0.013889,
+        "Secret Rare": 0.027778,
+        "Alternate art (not Leader)": 0.055556,
+        "Super Rare": 0.291667
+      }
+    },
+    "OP11: A Fist of Divine Speed": {
+      "manual": true,
+      "confidence": "estimated",
+      "sample": "derived from how a sealed case is collated — 12 boxes, each with known guaranteed hits — rather than from counted packs",
+      "source": "https://www.tcgtrading.cards/one-piece-tcg/sets/op11/box-ev",
+      "note": "Chase rates for OP11 read off the case collation: a case is 12 boxes of 24 packs, and the guaranteed hits per box fix how many of each turn up. Bandai publishes no odds, so this is the nearest thing to a structural figure. The common, uncommon and rare lines are still era estimates.",
+      "rates": {
+        "Manga rare": 0.000868,
+        "Special art (SP)": 0.006944,
+        "Alt-art Leader": 0.013889,
+        "Secret Rare": 0.027778,
+        "Alternate art (not Leader)": 0.055556,
+        "Super Rare": 0.291667
+      }
+    },
+    "OP12: Legacy of the Master": {
+      "manual": true,
+      "confidence": "estimated",
+      "sample": "derived from how a sealed case is collated — 12 boxes, each with known guaranteed hits — rather than from counted packs",
+      "source": "https://www.tcgtrading.cards/one-piece-tcg/sets/op12/box-ev",
+      "note": "Chase rates for OP12 read off the case collation: a case is 12 boxes of 24 packs, and the guaranteed hits per box fix how many of each turn up. Bandai publishes no odds, so this is the nearest thing to a structural figure. The common, uncommon and rare lines are still era estimates.",
+      "rates": {
+        "Manga rare": 0.000868,
+        "Special art (SP)": 0.006944,
+        "Alt-art Leader": 0.013889,
+        "Secret Rare": 0.027778,
+        "Alternate art (not Leader)": 0.055556,
+        "Super Rare": 0.291667
+      }
+    },
+    "OP13: Carrying On His Will": {
+      "manual": true,
+      "confidence": "estimated",
+      "sample": "derived from how a sealed case is collated — 12 boxes, each with known guaranteed hits — rather than from counted packs",
+      "source": "https://www.tcgtrading.cards/one-piece-tcg/sets/op13/box-ev",
+      "note": "Chase rates for OP13 read off the case collation: a case is 12 boxes of 24 packs, and the guaranteed hits per box fix how many of each turn up. Bandai publishes no odds, so this is the nearest thing to a structural figure. The common, uncommon and rare lines are still era estimates.",
+      "rates": {
+        "Gold DON!!": 0.006944,
+        "Manga rare": 0.000534,
+        "Special art (SP)": 0.006944,
+        "Alt-art Leader": 0.013889,
+        "Secret Rare": 0.027778,
+        "Alternate art (not Leader)": 0.055556,
+        "Super Rare": 0.291667
+      }
+    },
+    "OP14-EB04: The Azure Sea's Seven": {
+      "manual": true,
+      "confidence": "estimated",
+      "sample": "derived from how a sealed case is collated — 12 boxes, each with known guaranteed hits — rather than from counted packs",
+      "source": "https://www.tcgtrading.cards/one-piece-tcg/sets/op14/box-ev",
+      "note": "Chase rates for OP14 read off the case collation: a case is 12 boxes of 24 packs, and the guaranteed hits per box fix how many of each turn up. Bandai publishes no odds, so this is the nearest thing to a structural figure. The common, uncommon and rare lines are still era estimates.",
+      "rates": {
+        "Gold DON!!": 0.006944,
+        "Manga rare": 0.000868,
+        "Special art (SP)": 0.006944,
+        "Alt-art Leader": 0.013889,
+        "Secret Rare": 0.027778,
+        "Alternate art (not Leader)": 0.055556,
+        "Super Rare": 0.291667
+      }
+    },
+    "OP15-EB04: Adventure on Kami's Island": {
+      "manual": true,
+      "confidence": "estimated",
+      "sample": "derived from how a sealed case is collated — 12 boxes, each with known guaranteed hits — rather than from counted packs",
+      "source": "https://www.tcgtrading.cards/one-piece-tcg/sets/op15/box-ev",
+      "note": "Chase rates for OP15 read off the case collation: a case is 12 boxes of 24 packs, and the guaranteed hits per box fix how many of each turn up. Bandai publishes no odds, so this is the nearest thing to a structural figure. The common, uncommon and rare lines are still era estimates.",
+      "rates": {
+        "Gold DON!!": 0.006944,
+        "Manga rare": 0.000868,
+        "Special art (SP)": 0.006944,
+        "Alt-art Leader": 0.013889,
+        "Secret Rare": 0.027778,
+        "Alternate art (not Leader)": 0.055556,
+        "Super Rare": 0.291667
+      }
+    },
+    "OP16: The Time of Battle": {
+      "manual": true,
+      "confidence": "estimated",
+      "sample": "derived from how a sealed case is collated — 12 boxes, each with known guaranteed hits — rather than from counted packs",
+      "source": "https://www.tcgtrading.cards/one-piece-tcg/sets/op16/box-ev",
+      "note": "Chase rates for OP16 read off the case collation: a case is 12 boxes of 24 packs, and the guaranteed hits per box fix how many of each turn up. Bandai publishes no odds, so this is the nearest thing to a structural figure. The common, uncommon and rare lines are still era estimates.",
+      "rates": {
+        "Gold DON!!": 0.006944,
+        "Manga rare": 0.000868,
+        "Special art (SP)": 0.006944,
+        "Alt-art Leader": 0.013889,
+        "Secret Rare": 0.027778,
+        "Alternate art (not Leader)": 0.055556,
+        "Super Rare": 0.291667
+      }
+    },
+    "EB01: Extra Booster Memorial Collection": {
+      "manual": true,
+      "confidence": "estimated",
+      "sample": "derived from how a sealed case is collated — 12 boxes, each with known guaranteed hits — rather than from counted packs",
+      "source": "https://www.tcgtrading.cards/one-piece-tcg/sets/eb01/box-ev",
+      "note": "Chase rates for EB01 read off the case collation: a case is 12 boxes of 24 packs, and the guaranteed hits per box fix how many of each turn up. Bandai publishes no odds, so this is the nearest thing to a structural figure. The common, uncommon and rare lines are still era estimates.",
+      "rates": {
+        "Manga rare": 0.000868,
+        "Special art (SP)": 0.006944,
+        "Alt-art Leader": 0.013889,
+        "Secret Rare": 0.027778,
+        "Alternate art (not Leader)": 0.055556,
+        "Super Rare": 0.291667
+      }
+    },
+    "EB03: Extra Booster One Piece Heroines Edition": {
+      "manual": true,
+      "confidence": "estimated",
+      "sample": "derived from how a sealed case is collated — 12 boxes, each with known guaranteed hits — rather than from counted packs",
+      "source": "https://www.tcgtrading.cards/one-piece-tcg/sets/eb03/box-ev",
+      "note": "Chase rates for EB03 read off the case collation: a case is 12 boxes of 24 packs, and the guaranteed hits per box fix how many of each turn up. Bandai publishes no odds, so this is the nearest thing to a structural figure. The common, uncommon and rare lines are still era estimates.",
+      "rates": {
+        "Gold DON!!": 0.006944,
+        "Manga rare": 0.000694,
+        "Special art (SP)": 0.006944,
+        "Alt-art Leader": 0.013889,
+        "Secret Rare": 0.027778,
+        "Alternate art (not Leader)": 0.069444,
+        "Super Rare": 0.291667
       }
     }
   },
