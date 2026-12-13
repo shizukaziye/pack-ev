@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:20:10.631Z",
+ "updated": "2026-12-13T04:05:06.646Z",
  "game": "onepiece",
  "sets": [
   {
@@ -10,19 +10,19 @@
    "pack": {
     "id": 712904,
     "name": "The Dominance of God Booster Pack",
-    "market": 6.32,
+    "market": 6.71,
     "url": "https://www.tcgplayer.com/product/712904"
    },
    "sleevedPack": {
     "id": 712903,
     "name": "The Dominance of God Sleeved Booster Pack",
-    "market": 8.64,
+    "market": 8.6,
     "url": "https://www.tcgplayer.com/product/712903"
    },
    "box": {
     "id": 712901,
     "name": "The Dominance of God Booster Box",
-    "market": 179.64,
+    "market": 173.96,
     "url": "https://www.tcgplayer.com/product/712901"
    },
    "cards": 163,
@@ -43,8 +43,8 @@
      "variant": "base",
      "n": 11,
      "nPriced": 11,
-     "avg": 249.096,
-     "median": 0.95,
+     "avg": 249.146,
+     "median": 0.99,
      "max": 2728.89
     },
     {
@@ -53,9 +53,9 @@
      "variant": "alt",
      "n": 5,
      "nPriced": 5,
-     "avg": 183.09,
-     "median": 41.89,
-     "max": 513.48
+     "avg": 185.018,
+     "median": 40.53,
+     "max": 513.36
     },
     {
      "rarity": "Super Rare",
@@ -63,19 +63,9 @@
      "variant": "special",
      "n": 3,
      "nPriced": 3,
-     "avg": 93.59,
-     "median": 70.59,
-     "max": 148.82
-    },
-    {
-     "rarity": "Leader",
-     "printing": "Normal",
-     "variant": "base",
-     "n": 7,
-     "nPriced": 7,
-     "avg": 80.541,
-     "median": 0.11,
-     "max": 563.02
+     "avg": 89.803,
+     "median": 70.51,
+     "max": 145.28
     },
     {
      "rarity": "Rare",
@@ -83,9 +73,19 @@
      "variant": "special",
      "n": 3,
      "nPriced": 3,
-     "avg": 76.123,
+     "avg": 75.947,
      "median": 67.49,
-     "max": 93.83
+     "max": 93.23
+    },
+    {
+     "rarity": "Leader",
+     "printing": "Normal",
+     "variant": "base",
+     "n": 7,
+     "nPriced": 7,
+     "avg": 74.548,
+     "median": 0.139,
+     "max": 521.07
     },
     {
      "rarity": "Leader",
@@ -93,9 +93,9 @@
      "variant": "alt",
      "n": 6,
      "nPriced": 6,
-     "avg": 37.498,
-     "median": 44.93,
-     "max": 51.06
+     "avg": 36.972,
+     "median": 44.66,
+     "max": 50.95
     },
     {
      "rarity": "Rare",
@@ -103,9 +103,9 @@
      "variant": "alt",
      "n": 7,
      "nPriced": 7,
-     "avg": 25.811,
-     "median": 9.525,
-     "max": 121.75
+     "avg": 25.87,
+     "median": 9.43,
+     "max": 122.83
     },
     {
      "rarity": "Super Rare",
@@ -113,9 +113,9 @@
      "variant": "alt",
      "n": 10,
      "nPriced": 10,
-     "avg": 17.692,
-     "median": 18.4,
-     "max": 31.29
+     "avg": 17.391,
+     "median": 17.74,
+     "max": 31.61
     },
     {
      "rarity": "Secret Rare",
@@ -123,9 +123,9 @@
      "variant": "base",
      "n": 2,
      "nPriced": 2,
-     "avg": 13.88,
-     "median": 18.11,
-     "max": 18.11
+     "avg": 12.9,
+     "median": 17.7,
+     "max": 17.7
     },
     {
      "rarity": "DON!!",
@@ -133,9 +133,9 @@
      "variant": "base",
      "n": 2,
      "nPriced": 2,
-     "avg": 2.555,
-     "median": 4.33,
-     "max": 4.33
+     "avg": 2.566,
+     "median": 4.32,
+     "max": 4.32
     },
     {
      "rarity": "DON!!",
@@ -143,9 +143,9 @@
      "variant": "alt",
      "n": 2,
      "nPriced": 2,
-     "avg": 2.333,
-     "median": 4.37,
-     "max": 4.37
+     "avg": 2.33,
+     "median": 4.39,
+     "max": 4.39
     },
     {
      "rarity": "Rare",
@@ -153,9 +153,9 @@
      "variant": "base",
      "n": 29,
      "nPriced": 29,
-     "avg": 1.23,
-     "median": 0.21,
-     "max": 30.1
+     "avg": 1.222,
+     "median": 0.197,
+     "max": 29.72
     },
     {
      "rarity": "Uncommon",
@@ -163,9 +163,9 @@
      "variant": "base",
      "n": 30,
      "nPriced": 30,
-     "avg": 0.129,
+     "avg": 0.128,
      "median": 0.13,
-     "max": 0.24
+     "max": 0.21
     },
     {
      "rarity": "Common",
@@ -173,7 +173,7 @@
      "variant": "base",
      "n": 45,
      "nPriced": 45,
-     "avg": 0.073,
+     "avg": 0.071,
      "median": 0.07,
      "max": 0.1
     }
@@ -208,7 +208,7 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "base",
-     "price": 563.02,
+     "price": 521.07,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/731750_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/731750"
     },
@@ -219,7 +219,7 @@
      "rarity": "Secret Rare",
      "printing": null,
      "variant": "alt",
-     "price": 513.48,
+     "price": 513.36,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/712890_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/712890"
     },
@@ -230,7 +230,7 @@
      "rarity": "Secret Rare",
      "printing": null,
      "variant": "alt",
-     "price": 317.67,
+     "price": 330.18,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/712889_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/712889"
     },
@@ -241,7 +241,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "special",
-     "price": 148.82,
+     "price": 145.28,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/735253_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/735253"
     },
@@ -252,7 +252,7 @@
      "rarity": "Rare",
      "printing": null,
      "variant": "alt",
-     "price": 121.75,
+     "price": 122.83,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/734013_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/734013"
     },
@@ -263,7 +263,7 @@
      "rarity": "Rare",
      "printing": null,
      "variant": "special",
-     "price": 93.83,
+     "price": 93.23,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/731752_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/731752"
     },
@@ -274,7 +274,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "special",
-     "price": 70.59,
+     "price": 70.51,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/735254_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/735254"
     },
@@ -296,7 +296,7 @@
      "rarity": "Rare",
      "printing": null,
      "variant": "special",
-     "price": 67.05,
+     "price": 67.12,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/731748_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/731748"
     },
@@ -307,7 +307,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "special",
-     "price": 61.36,
+     "price": 53.62,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/735271_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/735271"
     },
@@ -318,7 +318,7 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "alt",
-     "price": 51.06,
+     "price": 50.95,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/731746_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/731746"
     },
@@ -329,7 +329,7 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "alt",
-     "price": 49,
+     "price": 48.19,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/734012_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/734012"
     },
@@ -340,7 +340,7 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "alt",
-     "price": 44.93,
+     "price": 44.66,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/731747_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/731747"
     }
@@ -354,19 +354,19 @@
    "pack": {
     "id": 711383,
     "name": "Extra Booster: One Piece Heroines Edition Vol.2 - Booster Pack",
-    "market": 8.34,
+    "market": 8.02,
     "url": "https://www.tcgplayer.com/product/711383"
    },
    "sleevedPack": {
     "id": 711384,
     "name": "Extra Booster: One Piece Heroines Edition Vol.2 - Sleeved Booster Pack",
-    "market": 13.59,
+    "market": 13.72,
     "url": "https://www.tcgplayer.com/product/711384"
    },
    "box": {
     "id": 711385,
     "name": "Extra Booster: One Piece Heroines Edition Vol.2 - Booster Box",
-    "market": 197.63,
+    "market": 192.45,
     "url": "https://www.tcgplayer.com/product/711385"
    },
    "cards": 101,
@@ -387,7 +387,7 @@
      "variant": "special",
      "n": 4,
      "nPriced": 4,
-     "avg": 298.585,
+     "avg": 298.37,
      "median": 268.95,
      "max": 633.57
     },
@@ -397,9 +397,9 @@
      "variant": "special",
      "n": 4,
      "nPriced": 4,
-     "avg": 227.315,
+     "avg": 227.278,
      "median": 263.63,
-     "max": 341.06
+     "max": 341.11
     },
     {
      "rarity": "Leader",
@@ -407,8 +407,8 @@
      "variant": "base",
      "n": 9,
      "nPriced": 9,
-     "avg": 210.867,
-     "median": 74.16,
+     "avg": 210.579,
+     "median": 74.07,
      "max": 1283.12
     },
     {
@@ -417,8 +417,8 @@
      "variant": "base",
      "n": 20,
      "nPriced": 20,
-     "avg": 85.05,
-     "median": 13.68,
+     "avg": 84.89,
+     "median": 13.1,
      "max": 1477.49
     },
     {
@@ -427,9 +427,9 @@
      "variant": "alt",
      "n": 1,
      "nPriced": 1,
-     "avg": 16.06,
-     "median": 16.06,
-     "max": 16.06
+     "avg": 16.13,
+     "median": 16.13,
+     "max": 16.13
     },
     {
      "rarity": "DON!!",
@@ -437,9 +437,9 @@
      "variant": "special",
      "n": 1,
      "nPriced": 1,
-     "avg": 15.98,
-     "median": 15.98,
-     "max": 15.98
+     "avg": 15.74,
+     "median": 15.74,
+     "max": 15.74
     },
     {
      "rarity": "DON!!",
@@ -447,7 +447,7 @@
      "variant": "alt",
      "n": 2,
      "nPriced": 2,
-     "avg": 13.605,
+     "avg": 13.61,
      "median": 26.04,
      "max": 26.04
     },
@@ -457,9 +457,9 @@
      "variant": "alt",
      "n": 6,
      "nPriced": 6,
-     "avg": 11.508,
-     "median": 8.07,
-     "max": 24.7
+     "avg": 11.211,
+     "median": 8.324,
+     "max": 23.41
     },
     {
      "rarity": "Secret Rare",
@@ -467,9 +467,9 @@
      "variant": "base",
      "n": 1,
      "nPriced": 1,
-     "avg": 5,
-     "median": 5,
-     "max": 5
+     "avg": 3.67,
+     "median": 3.67,
+     "max": 3.67
     },
     {
      "rarity": "DON!!",
@@ -477,9 +477,9 @@
      "variant": "base",
      "n": 1,
      "nPriced": 1,
-     "avg": 1.063,
-     "median": 1.063,
-     "max": 1.0632
+     "avg": 1.01,
+     "median": 1.01,
+     "max": 1.01
     },
     {
      "rarity": "Rare",
@@ -487,9 +487,9 @@
      "variant": "base",
      "n": 22,
      "nPriced": 22,
-     "avg": 0.777,
-     "median": 0.19,
-     "max": 12.3
+     "avg": 0.731,
+     "median": 0.2,
+     "max": 11.27
     },
     {
      "rarity": "Common",
@@ -554,7 +554,7 @@
      "rarity": "Rare",
      "printing": null,
      "variant": "special",
-     "price": 341.06,
+     "price": 341.11,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/722775_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/722775"
     },
@@ -587,7 +587,7 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "base",
-     "price": 183.28,
+     "price": 183.17,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/724620_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/724620"
     },
@@ -598,20 +598,9 @@
      "rarity": "Rare",
      "printing": null,
      "variant": "special",
-     "price": 165.77,
+     "price": 165.75,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/722712_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/722712"
-    },
-    {
-     "id": 724683,
-     "name": "Nami (OP11-041) (Heroine Leader)",
-     "num": "OP11-041",
-     "rarity": "Leader",
-     "printing": null,
-     "variant": "base",
-     "price": 150.91,
-     "image": "https://tcgplayer-cdn.tcgplayer.com/product/724683_in_400x400.jpg",
-     "url": "https://www.tcgplayer.com/product/724683"
     },
     {
      "id": 723138,
@@ -620,9 +609,20 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "special",
-     "price": 150.17,
+     "price": 149.37,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/723138_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/723138"
+    },
+    {
+     "id": 724683,
+     "name": "Nami (OP11-041) (Heroine Leader)",
+     "num": "OP11-041",
+     "rarity": "Leader",
+     "printing": null,
+     "variant": "base",
+     "price": 148.02,
+     "image": "https://tcgplayer-cdn.tcgplayer.com/product/724683_in_400x400.jpg",
+     "url": "https://www.tcgplayer.com/product/724683"
     },
     {
      "id": 722703,
@@ -631,7 +631,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "special",
-     "price": 141.65,
+     "price": 141.59,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/722703_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/722703"
     },
@@ -642,7 +642,7 @@
      "rarity": "Rare",
      "printing": null,
      "variant": "special",
-     "price": 138.8,
+     "price": 138.62,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/723146_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/723146"
     },
@@ -664,7 +664,7 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "base",
-     "price": 74.16,
+     "price": 74.07,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/724621_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/724621"
     }
@@ -678,7 +678,7 @@
    "pack": {
     "id": 704756,
     "name": "The World's Strongest Warriors Booster Pack",
-    "market": 8.55,
+    "market": 8.59,
     "url": "https://www.tcgplayer.com/product/704756"
    },
    "sleevedPack": {
@@ -690,7 +690,7 @@
    "box": {
     "id": 704752,
     "name": "The World's Strongest Warriors Booster Box",
-    "market": 257.33,
+    "market": 255.47,
     "url": "https://www.tcgplayer.com/product/704752"
    },
    "cards": 180,
@@ -699,8 +699,8 @@
      "rarity": "Secret Rare",
      "printing": "Normal",
      "variant": "superalt",
-     "n": 1,
-     "nPriced": 1,
+     "n": 2,
+     "nPriced": 2,
      "avg": 6100,
      "median": 6100,
      "max": 6100
@@ -711,8 +711,8 @@
      "variant": "manga",
      "n": 4,
      "nPriced": 4,
-     "avg": 901.848,
-     "median": 961.3,
+     "avg": 894.328,
+     "median": 931.22,
      "max": 1250.54
     },
     {
@@ -721,9 +721,9 @@
      "variant": "special",
      "n": 7,
      "nPriced": 7,
-     "avg": 163.126,
-     "median": 108.25,
-     "max": 327.71
+     "avg": 162.961,
+     "median": 106.59,
+     "max": 330.03
     },
     {
      "rarity": "Super Rare",
@@ -741,8 +741,8 @@
      "variant": "base",
      "n": 7,
      "nPriced": 7,
-     "avg": 113.071,
-     "median": 0.12,
+     "avg": 113.079,
+     "median": 0.13,
      "max": 790.74
     },
     {
@@ -751,9 +751,9 @@
      "variant": "special",
      "n": 2,
      "nPriced": 2,
-     "avg": 101.25,
-     "median": 105.3,
-     "max": 105.3
+     "avg": 101.135,
+     "median": 105.14,
+     "max": 105.14
     },
     {
      "rarity": "Rare",
@@ -761,9 +761,9 @@
      "variant": "special",
      "n": 1,
      "nPriced": 1,
-     "avg": 79.18,
-     "median": 79.18,
-     "max": 79.18
+     "avg": 79.25,
+     "median": 79.25,
+     "max": 79.25
     },
     {
      "rarity": "Treasure Rare",
@@ -771,9 +771,9 @@
      "variant": "base",
      "n": 1,
      "nPriced": 1,
-     "avg": 26.24,
-     "median": 26.24,
-     "max": 26.24
+     "avg": 25.84,
+     "median": 25.84,
+     "max": 25.84
     },
     {
      "rarity": "Secret Rare",
@@ -781,9 +781,9 @@
      "variant": "alt",
      "n": 2,
      "nPriced": 2,
-     "avg": 20.59,
-     "median": 25.35,
-     "max": 25.35
+     "avg": 19.95,
+     "median": 24.16,
+     "max": 24.16
     },
     {
      "rarity": "Leader",
@@ -791,9 +791,9 @@
      "variant": "alt",
      "n": 6,
      "nPriced": 6,
-     "avg": 14.657,
-     "median": 13.72,
-     "max": 25.15
+     "avg": 14.602,
+     "median": 13.81,
+     "max": 24.71
     },
     {
      "rarity": "Rare",
@@ -801,9 +801,9 @@
      "variant": "alt",
      "n": 7,
      "nPriced": 7,
-     "avg": 13.734,
-     "median": 12.23,
-     "max": 34.54
+     "avg": 13.729,
+     "median": 12.33,
+     "max": 34.65
     },
     {
      "rarity": "Super Rare",
@@ -811,9 +811,9 @@
      "variant": "alt",
      "n": 10,
      "nPriced": 10,
-     "avg": 10.515,
+     "avg": 10.476,
      "median": 10.49,
-     "max": 25.43
+     "max": 24.87
     },
     {
      "rarity": "Secret Rare",
@@ -821,9 +821,9 @@
      "variant": "base",
      "n": 2,
      "nPriced": 2,
-     "avg": 7.7,
-     "median": 8.81,
-     "max": 8.81
+     "avg": 7.36,
+     "median": 8.2,
+     "max": 8.2
     },
     {
      "rarity": "DON!!",
@@ -832,8 +832,8 @@
      "n": 8,
      "nPriced": 8,
      "avg": 6.121,
-     "median": 5.02,
-     "max": 22.77
+     "median": 5.01,
+     "max": 22.78
     },
     {
      "rarity": "DON!!",
@@ -841,9 +841,9 @@
      "variant": "base",
      "n": 2,
      "nPriced": 2,
-     "avg": 2.835,
-     "median": 4.36,
-     "max": 4.36
+     "avg": 3.08,
+     "median": 4.49,
+     "max": 4.49
     },
     {
      "rarity": "Super Rare",
@@ -851,9 +851,9 @@
      "variant": "base",
      "n": 10,
      "nPriced": 10,
-     "avg": 0.935,
-     "median": 0.6,
-     "max": 2.88
+     "avg": 1.006,
+     "median": 0.64,
+     "max": 3.18
     },
     {
      "rarity": "Rare",
@@ -861,9 +861,9 @@
      "variant": "base",
      "n": 26,
      "nPriced": 26,
-     "avg": 0.285,
-     "median": 0.18,
-     "max": 2.32
+     "avg": 0.286,
+     "median": 0.17,
+     "max": 2.3
     },
     {
      "rarity": "Uncommon",
@@ -871,19 +871,19 @@
      "variant": "base",
      "n": 33,
      "nPriced": 33,
-     "avg": 0.276,
-     "median": 0.11,
+     "avg": 0.284,
+     "median": 0.12,
      "max": 3.62
     },
     {
      "rarity": "Common",
      "printing": "Normal",
      "variant": "base",
-     "n": 49,
-     "nPriced": 49,
-     "avg": 0.101,
-     "median": 0.06,
-     "max": 1.09
+     "n": 48,
+     "nPriced": 48,
+     "avg": 0.102,
+     "median": 0.07,
+     "max": 1.05
     },
     {
      "rarity": "Secret Rare",
@@ -897,6 +897,17 @@
     }
    ],
    "top": [
+    {
+     "id": 712117,
+     "name": "Rocks.D.Xebec (118) (Super Alternate Art)",
+     "num": "OP17-118",
+     "rarity": "Secret Rare",
+     "printing": null,
+     "variant": "superalt",
+     "price": 6100,
+     "image": "https://tcgplayer-cdn.tcgplayer.com/product/712117_in_400x400.jpg",
+     "url": "https://www.tcgplayer.com/product/712117"
+    },
     {
      "id": 712117,
      "name": "Rocks.D.Xebec (118) (Super Alternate Art)",
@@ -926,7 +937,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "manga",
-     "price": 961.3,
+     "price": 931.22,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/712083_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/712083"
     },
@@ -970,7 +981,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "special",
-     "price": 327.71,
+     "price": 330.03,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/712122_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/712122"
     },
@@ -981,7 +992,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "special",
-     "price": 307.19,
+     "price": 307.13,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/705991_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/705991"
     },
@@ -1014,7 +1025,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "special",
-     "price": 108.25,
+     "price": 106.59,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/712119_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/712119"
     },
@@ -1025,7 +1036,7 @@
      "rarity": "Promo",
      "printing": null,
      "variant": "special",
-     "price": 105.3,
+     "price": 105.14,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/707315_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/707315"
     },
@@ -1036,7 +1047,7 @@
      "rarity": "Promo",
      "printing": null,
      "variant": "special",
-     "price": 97.2,
+     "price": 97.13,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/712121_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/712121"
     },
@@ -1047,20 +1058,9 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "special",
-     "price": 83.22,
+     "price": 81.48,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/712123_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/712123"
-    },
-    {
-     "id": 707128,
-     "name": "Marshall.D.Teach (ST27-005) (SP)",
-     "num": "ST27-005",
-     "rarity": "Super Rare",
-     "printing": null,
-     "variant": "special",
-     "price": 79.77,
-     "image": "https://tcgplayer-cdn.tcgplayer.com/product/707128_in_400x400.jpg",
-     "url": "https://www.tcgplayer.com/product/707128"
     }
    ]
   },
@@ -1072,19 +1072,19 @@
    "pack": {
     "id": 689341,
     "name": "The Time of Battle Booster Pack",
-    "market": 7.05,
+    "market": 7.07,
     "url": "https://www.tcgplayer.com/product/689341"
    },
    "sleevedPack": {
     "id": 689347,
     "name": "The Time of Battle Sleeved Booster Pack",
-    "market": 11.2,
+    "market": 11.21,
     "url": "https://www.tcgplayer.com/product/689347"
    },
    "box": {
     "id": 689336,
     "name": "The Time of Battle Booster Box",
-    "market": 183.61,
+    "market": 183.93,
     "url": "https://www.tcgplayer.com/product/689336"
    },
    "cards": 159,
@@ -1115,9 +1115,9 @@
      "variant": "special",
      "n": 3,
      "nPriced": 3,
-     "avg": 155.193,
-     "median": 73.27,
-     "max": 343.17
+     "avg": 154.053,
+     "median": 73.08,
+     "max": 339.93
     },
     {
      "rarity": "Rare",
@@ -1125,9 +1125,9 @@
      "variant": "special",
      "n": 3,
      "nPriced": 3,
-     "avg": 42.27,
+     "avg": 42.25,
      "median": 43.22,
-     "max": 46.24
+     "max": 46.18
     },
     {
      "rarity": "Secret Rare",
@@ -1135,9 +1135,9 @@
      "variant": "alt",
      "n": 2,
      "nPriced": 2,
-     "avg": 26.585,
-     "median": 40.23,
-     "max": 40.23
+     "avg": 26.635,
+     "median": 40.34,
+     "max": 40.34
     },
     {
      "rarity": "Leader",
@@ -1145,9 +1145,9 @@
      "variant": "alt",
      "n": 6,
      "nPriced": 6,
-     "avg": 16.978,
-     "median": 14.51,
-     "max": 35.58
+     "avg": 16.855,
+     "median": 14.48,
+     "max": 35.19
     },
     {
      "rarity": "Secret Rare",
@@ -1155,9 +1155,9 @@
      "variant": "base",
      "n": 2,
      "nPriced": 2,
-     "avg": 16.4,
-     "median": 28.87,
-     "max": 28.87
+     "avg": 16.475,
+     "median": 28.89,
+     "max": 28.89
     },
     {
      "rarity": "Super Rare",
@@ -1165,9 +1165,9 @@
      "variant": "alt",
      "n": 9,
      "nPriced": 9,
-     "avg": 12.802,
-     "median": 10.06,
-     "max": 34.61
+     "avg": 12.787,
+     "median": 9.78,
+     "max": 34.35
     },
     {
      "rarity": "Rare",
@@ -1175,9 +1175,9 @@
      "variant": "alt",
      "n": 8,
      "nPriced": 8,
-     "avg": 10.634,
-     "median": 7.44,
-     "max": 42.25
+     "avg": 10.489,
+     "median": 7.26,
+     "max": 41.26
     },
     {
      "rarity": "Treasure Rare",
@@ -1185,9 +1185,9 @@
      "variant": "base",
      "n": 1,
      "nPriced": 1,
-     "avg": 8.67,
-     "median": 8.67,
-     "max": 8.67
+     "avg": 8.61,
+     "median": 8.61,
+     "max": 8.61
     },
     {
      "rarity": "Super Rare",
@@ -1195,9 +1195,9 @@
      "variant": "fullart",
      "n": 1,
      "nPriced": 1,
-     "avg": 5.02,
-     "median": 5.02,
-     "max": 5.02
+     "avg": 4.86,
+     "median": 4.86,
+     "max": 4.86
     },
     {
      "rarity": "DON!!",
@@ -1205,9 +1205,9 @@
      "variant": "base",
      "n": 2,
      "nPriced": 2,
-     "avg": 1.97,
-     "median": 3.45,
-     "max": 3.45
+     "avg": 2.175,
+     "median": 3.86,
+     "max": 3.86
     },
     {
      "rarity": "DON!!",
@@ -1216,8 +1216,8 @@
      "n": 2,
      "nPriced": 2,
      "avg": 1.59,
-     "median": 2.88,
-     "max": 2.88
+     "median": 2.9,
+     "max": 2.9
     },
     {
      "rarity": "Super Rare",
@@ -1225,19 +1225,19 @@
      "variant": "base",
      "n": 10,
      "nPriced": 10,
-     "avg": 1.571,
-     "median": 0.54,
-     "max": 11.77
+     "avg": 1.534,
+     "median": 0.5,
+     "max": 11.42
     },
     {
      "rarity": "Rare",
      "printing": "Normal",
      "variant": "base",
-     "n": 26,
-     "nPriced": 26,
-     "avg": 0.185,
+     "n": 27,
+     "nPriced": 27,
+     "avg": 0.184,
      "median": 0.13,
-     "max": 1.02
+     "max": 1
     },
     {
      "rarity": "Leader",
@@ -1245,9 +1245,9 @@
      "variant": "base",
      "n": 6,
      "nPriced": 6,
-     "avg": 0.118,
-     "median": 0.12,
-     "max": 0.15
+     "avg": 0.125,
+     "median": 0.13,
+     "max": 0.18
     },
     {
      "rarity": "Uncommon",
@@ -1257,15 +1257,15 @@
      "nPriced": 30,
      "avg": 0.112,
      "median": 0.07,
-     "max": 0.85
+     "max": 0.74
     },
     {
      "rarity": "Common",
      "printing": "Normal",
      "variant": "base",
-     "n": 45,
-     "nPriced": 45,
-     "avg": 0.059,
+     "n": 44,
+     "nPriced": 44,
+     "avg": 0.058,
      "median": 0.06,
      "max": 0.13
     }
@@ -1311,7 +1311,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "special",
-     "price": 343.17,
+     "price": 339.93,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/695324_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/695324"
     },
@@ -1322,7 +1322,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "special",
-     "price": 73.27,
+     "price": 73.08,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/695508_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/695508"
     },
@@ -1333,7 +1333,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "special",
-     "price": 49.14,
+     "price": 49.15,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/695325_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/695325"
     },
@@ -1344,7 +1344,7 @@
      "rarity": "Rare",
      "printing": null,
      "variant": "special",
-     "price": 46.24,
+     "price": 46.18,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/695509_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/695509"
     },
@@ -1366,7 +1366,7 @@
      "rarity": "Rare",
      "printing": null,
      "variant": "alt",
-     "price": 42.25,
+     "price": 41.26,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/696100_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/696100"
     },
@@ -1377,7 +1377,7 @@
      "rarity": "Secret Rare",
      "printing": null,
      "variant": "alt",
-     "price": 40.23,
+     "price": 40.34,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/695757_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/695757"
     },
@@ -1399,7 +1399,7 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "alt",
-     "price": 35.58,
+     "price": 35.19,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/694068_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/694068"
     },
@@ -1410,7 +1410,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "alt",
-     "price": 34.61,
+     "price": 34.35,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/696044_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/696044"
     },
@@ -1421,7 +1421,7 @@
      "rarity": "Secret Rare",
      "printing": null,
      "variant": "base",
-     "price": 28.87,
+     "price": 28.89,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/695756_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/695756"
     },
@@ -1432,7 +1432,7 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "alt",
-     "price": 25.25,
+     "price": 25.07,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/696007_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/696007"
     }
@@ -1458,7 +1458,7 @@
    "box": {
     "id": 682057,
     "name": "Adventure on Kami's Island Booster Box",
-    "market": 214.69,
+    "market": 215.72,
     "url": "https://www.tcgplayer.com/product/682057"
    },
    "cards": 207,
@@ -1489,8 +1489,8 @@
      "variant": "special",
      "n": 5,
      "nPriced": 5,
-     "avg": 193.21,
-     "median": 148.84,
+     "avg": 192.158,
+     "median": 143.99,
      "max": 357.23
     },
     {
@@ -1509,9 +1509,9 @@
      "variant": "base",
      "n": 1,
      "nPriced": 1,
-     "avg": 87.31,
-     "median": 87.31,
-     "max": 87.31
+     "avg": 87.43,
+     "median": 87.43,
+     "max": 87.43
     },
     {
      "rarity": "Promo",
@@ -1529,8 +1529,8 @@
      "variant": "base",
      "n": 40,
      "nPriced": 40,
-     "avg": 37.924,
-     "median": 0.18,
+     "avg": 37.92,
+     "median": 0.19,
      "max": 1499
     },
     {
@@ -1539,9 +1539,9 @@
      "variant": "alt",
      "n": 7,
      "nPriced": 7,
-     "avg": 26.591,
-     "median": 23.92,
-     "max": 52.24
+     "avg": 26.666,
+     "median": 23.77,
+     "max": 52.53
     },
     {
      "rarity": "Super Rare",
@@ -1549,9 +1549,9 @@
      "variant": "alt",
      "n": 14,
      "nPriced": 14,
-     "avg": 26.336,
-     "median": 12.3,
-     "max": 68.89
+     "avg": 26.289,
+     "median": 12.11,
+     "max": 68.33
     },
     {
      "rarity": "Secret Rare",
@@ -1559,9 +1559,9 @@
      "variant": "alt",
      "n": 3,
      "nPriced": 3,
-     "avg": 21.203,
-     "median": 19.51,
-     "max": 24.7
+     "avg": 21.263,
+     "median": 19.74,
+     "max": 24.63
     },
     {
      "rarity": "Rare",
@@ -1569,9 +1569,9 @@
      "variant": "alt",
      "n": 11,
      "nPriced": 11,
-     "avg": 17.207,
-     "median": 8.29,
-     "max": 68.76
+     "avg": 17.097,
+     "median": 8.41,
+     "max": 68.51
     },
     {
      "rarity": "Secret Rare",
@@ -1579,8 +1579,8 @@
      "variant": "base",
      "n": 3,
      "nPriced": 3,
-     "avg": 7.2,
-     "median": 6.96,
+     "avg": 7.263,
+     "median": 7.02,
      "max": 8.26
     },
     {
@@ -1589,9 +1589,9 @@
      "variant": "base",
      "n": 14,
      "nPriced": 14,
-     "avg": 5.991,
-     "median": 1.18,
-     "max": 29.71
+     "avg": 5.961,
+     "median": 1.09,
+     "max": 29.21
     },
     {
      "rarity": "DON!!",
@@ -1599,9 +1599,9 @@
      "variant": "special",
      "n": 1,
      "nPriced": 1,
-     "avg": 3.05,
-     "median": 3.05,
-     "max": 3.0496
+     "avg": 3.03,
+     "median": 3.03,
+     "max": 3.03
     },
     {
      "rarity": "DON!!",
@@ -1609,9 +1609,9 @@
      "variant": "base",
      "n": 3,
      "nPriced": 3,
-     "avg": 1.605,
-     "median": 0.834,
-     "max": 3.75
+     "avg": 1.637,
+     "median": 0.85,
+     "max": 3.83
     },
     {
      "rarity": "Uncommon",
@@ -1619,9 +1619,9 @@
      "variant": "base",
      "n": 32,
      "nPriced": 32,
-     "avg": 0.261,
+     "avg": 0.258,
      "median": 0.13,
-     "max": 2.96
+     "max": 2.95
     },
     {
      "rarity": "Leader",
@@ -1629,9 +1629,9 @@
      "variant": "base",
      "n": 7,
      "nPriced": 7,
-     "avg": 0.157,
+     "avg": 0.155,
      "median": 0.15,
-     "max": 0.23
+     "max": 0.2276
     },
     {
      "rarity": "Common",
@@ -1639,9 +1639,9 @@
      "variant": "base",
      "n": 60,
      "nPriced": 60,
-     "avg": 0.08,
+     "avg": 0.079,
      "median": 0.08,
-     "max": 0.12
+     "max": 0.14
     }
    ],
    "top": [
@@ -1729,7 +1729,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "special",
-     "price": 148.84,
+     "price": 143.99,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/685032_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/685032"
     },
@@ -1751,7 +1751,7 @@
      "rarity": "Treasure Rare",
      "printing": null,
      "variant": "base",
-     "price": 87.31,
+     "price": 87.43,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/685335_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/685335"
     },
@@ -1762,7 +1762,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "special",
-     "price": 84.45,
+     "price": 84.04,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/685008_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/685008"
     },
@@ -1778,26 +1778,26 @@
      "url": "https://www.tcgplayer.com/product/685482"
     },
     {
-     "id": 685330,
-     "name": "Borsalino (Alternate Art)",
-     "num": "EB04-058",
-     "rarity": "Super Rare",
-     "printing": null,
-     "variant": "alt",
-     "price": 68.89,
-     "image": "https://tcgplayer-cdn.tcgplayer.com/product/685330_in_400x400.jpg",
-     "url": "https://www.tcgplayer.com/product/685330"
-    },
-    {
      "id": 685428,
      "name": "Lightning Dragon (Alternate Art)",
      "num": "OP15-077",
      "rarity": "Rare",
      "printing": null,
      "variant": "alt",
-     "price": 68.76,
+     "price": 68.51,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/685428_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/685428"
+    },
+    {
+     "id": 685330,
+     "name": "Borsalino (Alternate Art)",
+     "num": "EB04-058",
+     "rarity": "Super Rare",
+     "printing": null,
+     "variant": "alt",
+     "price": 68.33,
+     "image": "https://tcgplayer-cdn.tcgplayer.com/product/685330_in_400x400.jpg",
+     "url": "https://www.tcgplayer.com/product/685330"
     },
     {
      "id": 685430,
@@ -1806,7 +1806,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "alt",
-     "price": 66.19,
+     "price": 66.89,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/685430_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/685430"
     }
@@ -1843,7 +1843,7 @@
      "variant": "special",
      "n": 9,
      "nPriced": 9,
-     "avg": 592.816,
+     "avg": 592.147,
      "median": 359.67,
      "max": 1375.86
     },
@@ -1853,9 +1853,9 @@
      "variant": "special",
      "n": 5,
      "nPriced": 5,
-     "avg": 45.214,
-     "median": 46.65,
-     "max": 58.86
+     "avg": 44.956,
+     "median": 46.41,
+     "max": 57.78
     },
     {
      "rarity": "Super Rare",
@@ -1863,9 +1863,9 @@
      "variant": "alt",
      "n": 9,
      "nPriced": 9,
-     "avg": 17.453,
-     "median": 13.14,
-     "max": 34.64
+     "avg": 17.446,
+     "median": 13.24,
+     "max": 34.38
     },
     {
      "rarity": "Secret Rare",
@@ -1873,9 +1873,9 @@
      "variant": "alt",
      "n": 2,
      "nPriced": 2,
-     "avg": 10.865,
-     "median": 12.17,
-     "max": 12.17
+     "avg": 10.835,
+     "median": 12.1,
+     "max": 12.1
     },
     {
      "rarity": "Leader",
@@ -1883,9 +1883,9 @@
      "variant": "alt",
      "n": 1,
      "nPriced": 1,
-     "avg": 6.19,
-     "median": 6.19,
-     "max": 6.19
+     "avg": 6.13,
+     "median": 6.13,
+     "max": 6.13
     },
     {
      "rarity": "Rare",
@@ -1893,8 +1893,8 @@
      "variant": "alt",
      "n": 6,
      "nPriced": 6,
-     "avg": 4.782,
-     "median": 5.34,
+     "avg": 4.747,
+     "median": 5.33,
      "max": 8.91
     },
     {
@@ -1903,9 +1903,9 @@
      "variant": "base",
      "n": 11,
      "nPriced": 11,
-     "avg": 3.672,
-     "median": 0.72,
-     "max": 15.63
+     "avg": 3.671,
+     "median": 0.69,
+     "max": 15.6
     },
     {
      "rarity": "DON!!",
@@ -1913,9 +1913,9 @@
      "variant": "base",
      "n": 5,
      "nPriced": 5,
-     "avg": 3.254,
-     "median": 2.69,
-     "max": 5.37
+     "avg": 3.272,
+     "median": 2.72,
+     "max": 5.36
     },
     {
      "rarity": "Secret Rare",
@@ -1923,9 +1923,9 @@
      "variant": "base",
      "n": 2,
      "nPriced": 2,
-     "avg": 3.09,
-     "median": 3.69,
-     "max": 3.69
+     "avg": 3.12,
+     "median": 3.75,
+     "max": 3.75
     },
     {
      "rarity": "Rare",
@@ -1933,9 +1933,9 @@
      "variant": "base",
      "n": 22,
      "nPriced": 22,
-     "avg": 0.339,
-     "median": 0.19,
-     "max": 3.57
+     "avg": 0.333,
+     "median": 0.18,
+     "max": 3.54
     },
     {
      "rarity": "Common",
@@ -1943,9 +1943,9 @@
      "variant": "base",
      "n": 30,
      "nPriced": 30,
-     "avg": 0.244,
+     "avg": 0.245,
      "median": 0.08,
-     "max": 4.89
+     "max": 4.94
     },
     {
      "rarity": "Leader",
@@ -2010,7 +2010,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "special",
-     "price": 371.36,
+     "price": 368.37,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/672822_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/672822"
     },
@@ -2054,7 +2054,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "special",
-     "price": 90.2,
+     "price": 87.17,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/672821_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/672821"
     },
@@ -2076,7 +2076,7 @@
      "rarity": "DON!!",
      "printing": null,
      "variant": "special",
-     "price": 58.86,
+     "price": 57.78,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/677571_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/677571"
     },
@@ -2087,7 +2087,7 @@
      "rarity": "DON!!",
      "printing": null,
      "variant": "special",
-     "price": 55.17,
+     "price": 55.49,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/710746_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/710746"
     },
@@ -2098,7 +2098,7 @@
      "rarity": "DON!!",
      "printing": null,
      "variant": "special",
-     "price": 46.65,
+     "price": 46.41,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/677569_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/677569"
     },
@@ -2109,7 +2109,7 @@
      "rarity": "DON!!",
      "printing": null,
      "variant": "special",
-     "price": 39.93,
+     "price": 39.76,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/677559_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/677559"
     },
@@ -2120,7 +2120,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "alt",
-     "price": 34.64,
+     "price": 34.38,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/672768_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/672768"
     }
@@ -2134,7 +2134,7 @@
    "pack": {
     "id": 666577,
     "name": "The Azure Sea's Seven Booster Pack",
-    "market": 7.61,
+    "market": 7.7,
     "url": "https://www.tcgplayer.com/product/666577"
    },
    "sleevedPack": {
@@ -2146,10 +2146,10 @@
    "box": {
     "id": 665598,
     "name": "The Azure Sea's Seven Booster Box",
-    "market": 226.91,
+    "market": 227.1,
     "url": "https://www.tcgplayer.com/product/665598"
    },
-   "cards": 212,
+   "cards": 211,
    "buckets": [
     {
      "rarity": "Secret Rare",
@@ -2167,7 +2167,7 @@
      "variant": "special",
      "n": 8,
      "nPriced": 8,
-     "avg": 377.698,
+     "avg": 377.683,
      "median": 87.84,
      "max": 1094.08
     },
@@ -2187,9 +2187,9 @@
      "variant": "alt",
      "n": 11,
      "nPriced": 11,
-     "avg": 33.625,
-     "median": 14.15,
-     "max": 139.29
+     "avg": 33.414,
+     "median": 14.11,
+     "max": 140
     },
     {
      "rarity": "Secret Rare",
@@ -2197,9 +2197,9 @@
      "variant": "alt",
      "n": 2,
      "nPriced": 2,
-     "avg": 32.305,
-     "median": 54.74,
-     "max": 54.74
+     "avg": 31.835,
+     "median": 53.74,
+     "max": 53.74
     },
     {
      "rarity": "Super Rare",
@@ -2207,8 +2207,8 @@
      "variant": "alt",
      "n": 15,
      "nPriced": 15,
-     "avg": 27.955,
-     "median": 27.73,
+     "avg": 27.898,
+     "median": 27.85,
      "max": 68.23
     },
     {
@@ -2217,9 +2217,9 @@
      "variant": "alt",
      "n": 7,
      "nPriced": 7,
-     "avg": 27.197,
+     "avg": 27.096,
      "median": 16.62,
-     "max": 58.81
+     "max": 58.16
     },
     {
      "rarity": "Treasure Rare",
@@ -2237,9 +2237,9 @@
      "variant": "base",
      "n": 2,
      "nPriced": 2,
-     "avg": 8.259,
-     "median": 15.209,
-     "max": 15.2088
+     "avg": 8.76,
+     "median": 16.18,
+     "max": 16.18
     },
     {
      "rarity": "DON!!",
@@ -2247,9 +2247,9 @@
      "variant": "special",
      "n": 2,
      "nPriced": 2,
-     "avg": 6.535,
-     "median": 6.63,
-     "max": 6.63
+     "avg": 6.53,
+     "median": 6.61,
+     "max": 6.61
     },
     {
      "rarity": "Super Rare",
@@ -2257,9 +2257,9 @@
      "variant": "base",
      "n": 15,
      "nPriced": 15,
-     "avg": 3.153,
-     "median": 2.59,
-     "max": 9.78
+     "avg": 3.171,
+     "median": 2.65,
+     "max": 9.72
     },
     {
      "rarity": "DON!!",
@@ -2267,9 +2267,9 @@
      "variant": "base",
      "n": 4,
      "nPriced": 4,
-     "avg": 1.583,
+     "avg": 1.605,
      "median": 1.8,
-     "max": 3.75
+     "max": 3.83
     },
     {
      "rarity": "Rare",
@@ -2277,9 +2277,9 @@
      "variant": "base",
      "n": 44,
      "nPriced": 44,
-     "avg": 0.719,
+     "avg": 0.708,
      "median": 0.21,
-     "max": 7.13
+     "max": 7.3
     },
     {
      "rarity": "Leader",
@@ -2297,17 +2297,17 @@
      "variant": "base",
      "n": 30,
      "nPriced": 30,
-     "avg": 0.148,
+     "avg": 0.144,
      "median": 0.14,
-     "max": 0.55
+     "max": 0.57
     },
     {
      "rarity": "Common",
      "printing": "Normal",
      "variant": "base",
-     "n": 60,
-     "nPriced": 60,
-     "avg": 0.083,
+     "n": 59,
+     "nPriced": 59,
+     "avg": 0.082,
      "median": 0.08,
      "max": 0.15
     }
@@ -2375,7 +2375,7 @@
      "rarity": "Rare",
      "printing": null,
      "variant": "alt",
-     "price": 139.29,
+     "price": 140,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/670875_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/670875"
     },
@@ -2397,7 +2397,7 @@
      "rarity": "Rare",
      "printing": null,
      "variant": "alt",
-     "price": 124.74,
+     "price": 123.34,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/670874_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/670874"
     },
@@ -2441,7 +2441,7 @@
      "rarity": "Rare",
      "printing": null,
      "variant": "special",
-     "price": 62.18,
+     "price": 62.06,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/671450_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/671450"
     },
@@ -2452,7 +2452,7 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "alt",
-     "price": 58.81,
+     "price": 58.16,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/668335_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/668335"
     },
@@ -2474,7 +2474,7 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "alt",
-     "price": 56.3,
+     "price": 56.37,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/666519_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/666519"
     }
@@ -2488,41 +2488,41 @@
    "pack": {
     "id": 628351,
     "name": "Carrying On His Will Booster Pack",
-    "market": 10.06,
+    "market": 10.29,
     "url": "https://www.tcgplayer.com/product/628351"
    },
    "sleevedPack": {
     "id": 652643,
     "name": "Carrying On His Will Sleeved Booster Pack",
-    "market": 19.35,
+    "market": 19.36,
     "url": "https://www.tcgplayer.com/product/652643"
    },
    "box": {
     "id": 628352,
     "name": "Carrying On His Will Booster Box",
-    "market": 392.61,
+    "market": 392.73,
     "url": "https://www.tcgplayer.com/product/628352"
    },
-   "cards": 178,
+   "cards": 177,
    "buckets": [
     {
      "rarity": "Secret Rare",
      "printing": "Normal",
      "variant": "superalt",
      "n": 11,
-     "nPriced": 9,
-     "avg": 1301.961,
-     "median": 698.85,
+     "nPriced": 8,
+     "avg": 1657.339,
+     "median": 693.23,
      "max": 4800
     },
     {
      "rarity": "Super Rare",
      "printing": "Normal",
      "variant": "special",
-     "n": 5,
-     "nPriced": 5,
-     "avg": 442.964,
-     "median": 45.26,
+     "n": 4,
+     "nPriced": 4,
+     "avg": 544.958,
+     "median": 947.5,
      "max": 1146.95
     },
     {
@@ -2541,8 +2541,8 @@
      "variant": "alt",
      "n": 17,
      "nPriced": 17,
-     "avg": 113.609,
-     "median": 20.26,
+     "avg": 113.472,
+     "median": 19.6,
      "max": 373.8
     },
     {
@@ -2561,9 +2561,9 @@
      "variant": "base",
      "n": 1,
      "nPriced": 1,
-     "avg": 25.61,
-     "median": 25.61,
-     "max": 25.61
+     "avg": 25.27,
+     "median": 25.27,
+     "max": 25.27
     },
     {
      "rarity": "Secret Rare",
@@ -2571,9 +2571,9 @@
      "variant": "alt",
      "n": 3,
      "nPriced": 3,
-     "avg": 20.46,
-     "median": 12.65,
-     "max": 39.68
+     "avg": 20.473,
+     "median": 12.77,
+     "max": 39.61
     },
     {
      "rarity": "Leader",
@@ -2581,9 +2581,9 @@
      "variant": "alt",
      "n": 6,
      "nPriced": 6,
-     "avg": 16.71,
-     "median": 15.91,
-     "max": 27.81
+     "avg": 16.597,
+     "median": 15.93,
+     "max": 27.72
     },
     {
      "rarity": "Super Rare",
@@ -2591,9 +2591,9 @@
      "variant": "alt",
      "n": 10,
      "nPriced": 10,
-     "avg": 9.664,
-     "median": 10.96,
-     "max": 14.75
+     "avg": 9.599,
+     "median": 10.89,
+     "max": 14.36
     },
     {
      "rarity": "DON!!",
@@ -2601,9 +2601,9 @@
      "variant": "special",
      "n": 1,
      "nPriced": 1,
-     "avg": 4.09,
-     "median": 4.09,
-     "max": 4.09
+     "avg": 3.81,
+     "median": 3.81,
+     "max": 3.81
     },
     {
      "rarity": "Secret Rare",
@@ -2611,9 +2611,9 @@
      "variant": "base",
      "n": 3,
      "nPriced": 3,
-     "avg": 3.18,
+     "avg": 3.163,
      "median": 1.31,
-     "max": 7.35
+     "max": 7.33
     },
     {
      "rarity": "Super Rare",
@@ -2621,9 +2621,9 @@
      "variant": "base",
      "n": 10,
      "nPriced": 10,
-     "avg": 0.504,
-     "median": 0.41,
-     "max": 1.18
+     "avg": 0.469,
+     "median": 0.39,
+     "max": 1.02
     },
     {
      "rarity": "DON!!",
@@ -2641,9 +2641,9 @@
      "variant": "base",
      "n": 26,
      "nPriced": 26,
-     "avg": 0.253,
-     "median": 0.22,
-     "max": 0.6888
+     "avg": 0.244,
+     "median": 0.21,
+     "max": 0.67
     },
     {
      "rarity": "Leader",
@@ -2651,9 +2651,9 @@
      "variant": "base",
      "n": 6,
      "nPriced": 6,
-     "avg": 0.145,
-     "median": 0.15,
-     "max": 0.19
+     "avg": 0.142,
+     "median": 0.16,
+     "max": 0.16
     },
     {
      "rarity": "Uncommon",
@@ -2689,15 +2689,15 @@
      "url": "https://www.tcgplayer.com/product/657411"
     },
     {
-     "id": 657402,
-     "name": "Monkey.D.Luffy (118) (Super Alternate Art)",
-     "num": "OP13-118",
+     "id": 657411,
+     "name": "Sabo (120) (Red Super Alternate Art)",
+     "num": "OP13-120",
      "rarity": "Secret Rare",
      "printing": null,
      "variant": "superalt",
-     "price": 2251.47,
-     "image": "https://tcgplayer-cdn.tcgplayer.com/product/657402_in_400x400.jpg",
-     "url": "https://www.tcgplayer.com/product/657402"
+     "price": 4800,
+     "image": "https://tcgplayer-cdn.tcgplayer.com/product/657411_in_400x400.jpg",
+     "url": "https://www.tcgplayer.com/product/657411"
     },
     {
      "id": 657402,
@@ -2722,17 +2722,6 @@
      "url": "https://www.tcgplayer.com/product/657442"
     },
     {
-     "id": 657407,
-     "name": "Portgas.D.Ace (119) (Super Alternate Art)",
-     "num": "OP13-119",
-     "rarity": "Secret Rare",
-     "printing": null,
-     "variant": "superalt",
-     "price": 999.35,
-     "image": "https://tcgplayer-cdn.tcgplayer.com/product/657407_in_400x400.jpg",
-     "url": "https://www.tcgplayer.com/product/657407"
-    },
-    {
      "id": 657443,
      "name": "Shanks - OP09-004 (SP) (Silver)",
      "num": "OP09-004",
@@ -2750,7 +2739,7 @@
      "rarity": "Secret Rare",
      "printing": null,
      "variant": "superalt",
-     "price": 698.85,
+     "price": 693.23,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/657412_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/657412"
     },
@@ -2783,7 +2772,7 @@
      "rarity": "Rare",
      "printing": null,
      "variant": "alt",
-     "price": 351.83,
+     "price": 351.82,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/657364_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/657364"
     },
@@ -2841,6 +2830,17 @@
      "price": 236.49,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/657404_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/657404"
+    },
+    {
+     "id": 657446,
+     "name": "Gol.D.Roger - OP09-118 (SP) (Wanted Poster)",
+     "num": "OP09-118",
+     "rarity": "Secret Rare",
+     "printing": null,
+     "variant": "superalt",
+     "price": 125.27,
+     "image": "https://tcgplayer-cdn.tcgplayer.com/product/657446_in_400x400.jpg",
+     "url": "https://www.tcgplayer.com/product/657446"
     }
    ]
   },
@@ -2858,16 +2858,16 @@
    "sleevedPack": {
     "id": 657211,
     "name": "Premium Booster Vol. 2 - Sleeved Booster Pack",
-    "market": 29.79,
+    "market": 29.55,
     "url": "https://www.tcgplayer.com/product/657211"
    },
    "box": {
     "id": 628452,
     "name": "Premium Booster Vol. 2 - Booster Box",
-    "market": 349.32,
+    "market": 349.03,
     "url": "https://www.tcgplayer.com/product/628452"
    },
-   "cards": 375,
+   "cards": 377,
    "buckets": [
     {
      "rarity": "Secret Rare",
@@ -2875,9 +2875,9 @@
      "variant": "manga",
      "n": 1,
      "nPriced": 1,
-     "avg": 2018.56,
-     "median": 2018.56,
-     "max": 2018.56
+     "avg": 1983.63,
+     "median": 1983.63,
+     "max": 1983.63
     },
     {
      "rarity": "Secret Rare",
@@ -2905,8 +2905,8 @@
      "variant": "special",
      "n": 30,
      "nPriced": 30,
-     "avg": 83.661,
-     "median": 53.35,
+     "avg": 88.283,
+     "median": 67.5,
      "max": 272.74
     },
     {
@@ -2925,7 +2925,7 @@
      "variant": "alt",
      "n": 31,
      "nPriced": 31,
-     "avg": 71.451,
+     "avg": 71.085,
      "median": 17.38,
      "max": 888.67
     },
@@ -2933,9 +2933,9 @@
      "rarity": "Super Rare",
      "printing": "Normal",
      "variant": "alt",
-     "n": 9,
-     "nPriced": 9,
-     "avg": 27.92,
+     "n": 10,
+     "nPriced": 10,
+     "avg": 25.752,
      "median": 29.15,
      "max": 58.86
     },
@@ -2955,9 +2955,9 @@
      "variant": "base",
      "n": 8,
      "nPriced": 8,
-     "avg": 5.549,
-     "median": 2.82,
-     "max": 19.08
+     "avg": 5.46,
+     "median": 2.77,
+     "max": 18.52
     },
     {
      "rarity": "Uncommon",
@@ -2965,19 +2965,19 @@
      "variant": "alt",
      "n": 3,
      "nPriced": 3,
-     "avg": 3.843,
-     "median": 3.43,
+     "avg": 3.783,
+     "median": 3.3,
      "max": 6.15
     },
     {
      "rarity": "Promo",
      "printing": "Normal",
      "variant": "alt",
-     "n": 1,
-     "nPriced": 1,
-     "avg": 1.53,
-     "median": 1.53,
-     "max": 1.53
+     "n": 2,
+     "nPriced": 2,
+     "avg": 1.55,
+     "median": 1.55,
+     "max": 1.55
     },
     {
      "rarity": "Rare",
@@ -2985,9 +2985,9 @@
      "variant": "base",
      "n": 41,
      "nPriced": 41,
-     "avg": 1.27,
+     "avg": 1.293,
      "median": 0.33,
-     "max": 19.5
+     "max": 21.37
     },
     {
      "rarity": "Super Rare",
@@ -2995,19 +2995,19 @@
      "variant": "base",
      "n": 34,
      "nPriced": 34,
-     "avg": 1.211,
-     "median": 0.63,
-     "max": 9.77
+     "avg": 1.194,
+     "median": 0.57,
+     "max": 9.92
     },
     {
      "rarity": "DON!!",
      "printing": "Normal",
      "variant": "base",
-     "n": 30,
-     "nPriced": 30,
-     "avg": 1.071,
-     "median": 0.65,
-     "max": 3.69
+     "n": 29,
+     "nPriced": 29,
+     "avg": 1.11,
+     "median": 0.67,
+     "max": 3.77
     },
     {
      "rarity": "Common",
@@ -3015,9 +3015,9 @@
      "variant": "pirate",
      "n": 46,
      "nPriced": 46,
-     "avg": 0.433,
+     "avg": 0.449,
      "median": 0.25,
-     "max": 4.3844
+     "max": 5.2104
     },
     {
      "rarity": "Promo",
@@ -3025,39 +3025,39 @@
      "variant": "pirate",
      "n": 15,
      "nPriced": 15,
-     "avg": 0.377,
+     "avg": 0.375,
      "median": 0.29,
-     "max": 1.16
+     "max": 1.14
     },
     {
      "rarity": "Promo",
      "printing": "Normal",
      "variant": "base",
-     "n": 15,
-     "nPriced": 15,
-     "avg": 0.303,
+     "n": 16,
+     "nPriced": 16,
+     "avg": 0.291,
      "median": 0.28,
-     "max": 0.77
+     "max": 0.71
     },
     {
      "rarity": "Uncommon",
      "printing": "Normal",
      "variant": "pirate",
-     "n": 28,
-     "nPriced": 28,
-     "avg": 0.294,
+     "n": 29,
+     "nPriced": 29,
+     "avg": 0.29,
      "median": 0.23,
-     "max": 1.54
+     "max": 1.5
     },
     {
      "rarity": "Common",
      "printing": "Normal",
      "variant": "base",
-     "n": 46,
-     "nPriced": 46,
-     "avg": 0.16,
+     "n": 45,
+     "nPriced": 45,
+     "avg": 0.161,
      "median": 0.11,
-     "max": 0.97
+     "max": 0.96
     },
     {
      "rarity": "Uncommon",
@@ -3078,7 +3078,7 @@
      "rarity": "Secret Rare",
      "printing": null,
      "variant": "manga",
-     "price": 2018.56,
+     "price": 1983.63,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/654637_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/654637"
     },
@@ -3166,9 +3166,20 @@
      "rarity": "DON!!",
      "printing": null,
      "variant": "special",
-     "price": 181.5,
+     "price": 183.76,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/655914_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/655914"
+    },
+    {
+     "id": 655118,
+     "name": "DON!! Card (GEAR5 Luffy) (Gold)",
+     "num": null,
+     "rarity": "DON!!",
+     "printing": null,
+     "variant": "special",
+     "price": 175.23,
+     "image": "https://tcgplayer-cdn.tcgplayer.com/product/655118_in_400x400.jpg",
+     "url": "https://www.tcgplayer.com/product/655118"
     },
     {
      "id": 654141,
@@ -3224,17 +3235,6 @@
      "price": 134.63,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/655126_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/655126"
-    },
-    {
-     "id": 655896,
-     "name": "DON!! Card (Gear 4 Luffy) (Gold)",
-     "num": null,
-     "rarity": "DON!!",
-     "printing": null,
-     "variant": "special",
-     "price": 104.25,
-     "image": "https://tcgplayer-cdn.tcgplayer.com/product/655896_in_400x400.jpg",
-     "url": "https://www.tcgplayer.com/product/655896"
     }
    ]
   },
@@ -3258,10 +3258,10 @@
    "box": {
     "id": 628346,
     "name": "Legacy of the Master Booster Box",
-    "market": 264.24,
+    "market": 263.04,
     "url": "https://www.tcgplayer.com/product/628346"
    },
-   "cards": 159,
+   "cards": 157,
    "buckets": [
     {
      "rarity": "Secret Rare",
@@ -3277,10 +3277,10 @@
      "rarity": "Super Rare",
      "printing": "Normal",
      "variant": "special",
-     "n": 6,
-     "nPriced": 6,
-     "avg": 558.447,
-     "median": 189.23,
+     "n": 5,
+     "nPriced": 5,
+     "avg": 444.424,
+     "median": 105.55,
      "max": 1850.99
     },
     {
@@ -3289,7 +3289,7 @@
      "variant": "special",
      "n": 2,
      "nPriced": 2,
-     "avg": 34.995,
+     "avg": 34.895,
      "median": 36.82,
      "max": 36.82
     },
@@ -3309,9 +3309,9 @@
      "variant": "alt",
      "n": 6,
      "nPriced": 6,
-     "avg": 22.667,
-     "median": 26.61,
-     "max": 34.52
+     "avg": 22.54,
+     "median": 26.37,
+     "max": 34.19
     },
     {
      "rarity": "Rare",
@@ -3319,9 +3319,9 @@
      "variant": "alt",
      "n": 8,
      "nPriced": 8,
-     "avg": 20.506,
-     "median": 7.27,
-     "max": 87.95
+     "avg": 20.222,
+     "median": 7.28,
+     "max": 86.5592
     },
     {
      "rarity": "Secret Rare",
@@ -3329,9 +3329,9 @@
      "variant": "alt",
      "n": 2,
      "nPriced": 2,
-     "avg": 13.525,
-     "median": 15.95,
-     "max": 15.95
+     "avg": 13.485,
+     "median": 15.96,
+     "max": 15.96
     },
     {
      "rarity": "Super Rare",
@@ -3339,9 +3339,9 @@
      "variant": "alt",
      "n": 10,
      "nPriced": 10,
-     "avg": 11.408,
-     "median": 11.65,
-     "max": 23.67
+     "avg": 11.309,
+     "median": 11.54,
+     "max": 23.1
     },
     {
      "rarity": "Secret Rare",
@@ -3349,9 +3349,9 @@
      "variant": "base",
      "n": 2,
      "nPriced": 2,
-     "avg": 6.225,
-     "median": 8.63,
-     "max": 8.63
+     "avg": 6.34,
+     "median": 8.91,
+     "max": 8.91
     },
     {
      "rarity": "DON!!",
@@ -3359,9 +3359,9 @@
      "variant": "base",
      "n": 2,
      "nPriced": 2,
-     "avg": 2.105,
-     "median": 2.49,
-     "max": 2.49
+     "avg": 2.065,
+     "median": 2.35,
+     "max": 2.35
     },
     {
      "rarity": "Super Rare",
@@ -3369,8 +3369,8 @@
      "variant": "base",
      "n": 10,
      "nPriced": 10,
-     "avg": 1.43,
-     "median": 0.63,
+     "avg": 1.421,
+     "median": 0.64,
      "max": 5.6
     },
     {
@@ -3379,9 +3379,9 @@
      "variant": "base",
      "n": 26,
      "nPriced": 26,
-     "avg": 0.385,
+     "avg": 0.387,
      "median": 0.18,
-     "max": 3.72
+     "max": 3.66
     },
     {
      "rarity": "DON!!",
@@ -3399,7 +3399,7 @@
      "variant": "base",
      "n": 6,
      "nPriced": 6,
-     "avg": 0.148,
+     "avg": 0.145,
      "median": 0.15,
      "max": 0.18
     },
@@ -3407,11 +3407,11 @@
      "rarity": "Uncommon",
      "printing": "Normal",
      "variant": "base",
-     "n": 30,
-     "nPriced": 30,
-     "avg": 0.11,
+     "n": 29,
+     "nPriced": 29,
+     "avg": 0.111,
      "median": 0.1,
-     "max": 0.2
+     "max": 0.184
     },
     {
      "rarity": "Common",
@@ -3419,7 +3419,7 @@
      "variant": "base",
      "n": 46,
      "nPriced": 46,
-     "avg": 0.085,
+     "avg": 0.086,
      "median": 0.08,
      "max": 0.13
     }
@@ -3435,17 +3435,6 @@
      "price": 1850.99,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/646573_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/646573"
-    },
-    {
-     "id": 646572,
-     "name": "Marshall.D.Teach (SP) (Silver)",
-     "num": "OP09-093",
-     "rarity": "Super Rare",
-     "printing": null,
-     "variant": "special",
-     "price": 1126.66,
-     "image": "https://tcgplayer-cdn.tcgplayer.com/product/646572_in_400x400.jpg",
-     "url": "https://www.tcgplayer.com/product/646572"
     },
     {
      "id": 643867,
@@ -3476,7 +3465,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "special",
-     "price": 107.52,
+     "price": 105.55,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/646571_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/646571"
     },
@@ -3487,7 +3476,7 @@
      "rarity": "Rare",
      "printing": null,
      "variant": "alt",
-     "price": 87.95,
+     "price": 86.56,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/643769_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/643769"
     },
@@ -3509,7 +3498,7 @@
      "rarity": "Rare",
      "printing": null,
      "variant": "alt",
-     "price": 38.14,
+     "price": 37.81,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/643797_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/643797"
     },
@@ -3531,7 +3520,7 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "alt",
-     "price": 34.52,
+     "price": 34.19,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/643748_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/643748"
     },
@@ -3542,7 +3531,7 @@
      "rarity": "Rare",
      "printing": null,
      "variant": "special",
-     "price": 33.17,
+     "price": 32.97,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/646563_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/646563"
     },
@@ -3564,7 +3553,7 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "alt",
-     "price": 27.51,
+     "price": 27.47,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/643823_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/643823"
     },
@@ -3575,7 +3564,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "special",
-     "price": 26.74,
+     "price": 26.81,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/646564_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/646564"
     },
@@ -3586,9 +3575,20 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "alt",
-     "price": 26.61,
+     "price": 26.37,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/643799_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/643799"
+    },
+    {
+     "id": 643765,
+     "name": "Perona (Alternate Art)",
+     "num": "OP12-034",
+     "rarity": "Super Rare",
+     "printing": null,
+     "variant": "alt",
+     "price": 23.1,
+     "image": "https://tcgplayer-cdn.tcgplayer.com/product/643765_in_400x400.jpg",
+     "url": "https://www.tcgplayer.com/product/643765"
     }
    ]
   },
@@ -3600,7 +3600,7 @@
    "pack": {
     "id": 620179,
     "name": "A Fist of Divine Speed Booster Pack",
-    "market": 10.27,
+    "market": 10.26,
     "url": "https://www.tcgplayer.com/product/620179"
    },
    "sleevedPack": {
@@ -3612,7 +3612,7 @@
    "box": {
     "id": 620180,
     "name": "A Fist of Divine Speed Booster Box",
-    "market": 498.49,
+    "market": 495.81,
     "url": "https://www.tcgplayer.com/product/620180"
    },
    "cards": 158,
@@ -3623,7 +3623,7 @@
      "variant": "special",
      "n": 3,
      "nPriced": 3,
-     "avg": 6244.277,
+     "avg": 6243.997,
      "median": 5624.99,
      "max": 13000
     },
@@ -3633,9 +3633,9 @@
      "variant": "manga",
      "n": 1,
      "nPriced": 1,
-     "avg": 1159.92,
-     "median": 1159.92,
-     "max": 1159.92
+     "avg": 1138.56,
+     "median": 1138.56,
+     "max": 1138.56
     },
     {
      "rarity": "Super Rare",
@@ -3643,8 +3643,8 @@
      "variant": "special",
      "n": 4,
      "nPriced": 4,
-     "avg": 131.668,
-     "median": 110.43,
+     "avg": 131.278,
+     "median": 108.87,
      "max": 233.87
     },
     {
@@ -3653,9 +3653,9 @@
      "variant": "special",
      "n": 1,
      "nPriced": 1,
-     "avg": 39.98,
-     "median": 39.98,
-     "max": 39.98
+     "avg": 39.92,
+     "median": 39.92,
+     "max": 39.92
     },
     {
      "rarity": "Rare",
@@ -3663,9 +3663,9 @@
      "variant": "alt",
      "n": 9,
      "nPriced": 9,
-     "avg": 31.456,
+     "avg": 31.157,
      "median": 9.95,
-     "max": 170.4
+     "max": 167.56
     },
     {
      "rarity": "Leader",
@@ -3673,8 +3673,8 @@
      "variant": "alt",
      "n": 6,
      "nPriced": 6,
-     "avg": 23.637,
-     "median": 22.51,
+     "avg": 23.455,
+     "median": 22.45,
      "max": 42.26
     },
     {
@@ -3693,9 +3693,9 @@
      "variant": "alt",
      "n": 2,
      "nPriced": 2,
-     "avg": 11.615,
-     "median": 14.87,
-     "max": 14.87
+     "avg": 11.52,
+     "median": 14.66,
+     "max": 14.66
     },
     {
      "rarity": "Super Rare",
@@ -3703,9 +3703,9 @@
      "variant": "alt",
      "n": 10,
      "nPriced": 10,
-     "avg": 7.742,
-     "median": 6.5,
-     "max": 23.93
+     "avg": 7.789,
+     "median": 6.74,
+     "max": 24.14
     },
     {
      "rarity": "DON!!",
@@ -3714,8 +3714,8 @@
      "n": 2,
      "nPriced": 2,
      "avg": 2.395,
-     "median": 3.59,
-     "max": 3.59
+     "median": 3.58,
+     "max": 3.58
     },
     {
      "rarity": "Secret Rare",
@@ -3723,9 +3723,9 @@
      "variant": "base",
      "n": 2,
      "nPriced": 2,
-     "avg": 1.88,
-     "median": 2.5,
-     "max": 2.5
+     "avg": 1.905,
+     "median": 2.52,
+     "max": 2.52
     },
     {
      "rarity": "Super Rare",
@@ -3733,9 +3733,9 @@
      "variant": "base",
      "n": 10,
      "nPriced": 10,
-     "avg": 0.741,
-     "median": 0.46,
-     "max": 2.3
+     "avg": 0.746,
+     "median": 0.45,
+     "max": 2.34
     },
     {
      "rarity": "DON!!",
@@ -3753,9 +3753,9 @@
      "variant": "base",
      "n": 26,
      "nPriced": 26,
-     "avg": 0.19,
+     "avg": 0.187,
      "median": 0.15,
-     "max": 1.12
+     "max": 1.08
     },
     {
      "rarity": "Leader",
@@ -3773,7 +3773,7 @@
      "variant": "base",
      "n": 30,
      "nPriced": 30,
-     "avg": 0.12,
+     "avg": 0.118,
      "median": 0.11,
      "max": 0.31
     },
@@ -3785,7 +3785,7 @@
      "nPriced": 44,
      "avg": 0.081,
      "median": 0.08,
-     "max": 0.12
+     "max": 0.14
     }
    ],
    "top": [
@@ -3818,7 +3818,7 @@
      "rarity": "Secret Rare",
      "printing": null,
      "variant": "manga",
-     "price": 1159.92,
+     "price": 1138.56,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/632499_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/632499"
     },
@@ -3840,7 +3840,7 @@
      "rarity": "Rare",
      "printing": null,
      "variant": "alt",
-     "price": 170.4,
+     "price": 167.56,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/632453_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/632453"
     },
@@ -3851,7 +3851,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "special",
-     "price": 110.43,
+     "price": 108.87,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/632508_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/632508"
     },
@@ -3862,7 +3862,7 @@
      "rarity": "Secret Rare",
      "printing": null,
      "variant": "special",
-     "price": 107.84,
+     "price": 107,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/632505_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/632505"
     },
@@ -3906,7 +3906,7 @@
      "rarity": "Rare",
      "printing": null,
      "variant": "special",
-     "price": 39.98,
+     "price": 39.92,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/632507_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/632507"
     },
@@ -3917,7 +3917,7 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "alt",
-     "price": 36.38,
+     "price": 35.86,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/632404_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/632404"
     },
@@ -3950,7 +3950,7 @@
      "rarity": "Rare",
      "printing": null,
      "variant": "alt",
-     "price": 25.95,
+     "price": 25.99,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/632484_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/632484"
     }
@@ -3964,7 +3964,7 @@
    "pack": {
     "id": 586670,
     "name": "Royal Blood Booster Pack",
-    "market": 10.04,
+    "market": 10.05,
     "url": "https://www.tcgplayer.com/product/586670"
    },
    "sleevedPack": {
@@ -3976,7 +3976,7 @@
    "box": {
     "id": 586671,
     "name": "Royal Blood Booster Box",
-    "market": 243.56,
+    "market": 242.78,
     "url": "https://www.tcgplayer.com/product/586671"
    },
    "cards": 151,
@@ -3997,9 +3997,9 @@
      "variant": "special",
      "n": 2,
      "nPriced": 2,
-     "avg": 129.595,
-     "median": 160.62,
-     "max": 160.62
+     "avg": 128.625,
+     "median": 158.68,
+     "max": 158.68
     },
     {
      "rarity": "Common",
@@ -4027,9 +4027,9 @@
      "variant": "special",
      "n": 2,
      "nPriced": 2,
-     "avg": 29.96,
-     "median": 37.58,
-     "max": 37.58
+     "avg": 29.43,
+     "median": 36.52,
+     "max": 36.52
     },
     {
      "rarity": "Secret Rare",
@@ -4037,9 +4037,9 @@
      "variant": "alt",
      "n": 2,
      "nPriced": 2,
-     "avg": 18.695,
-     "median": 20.07,
-     "max": 20.07
+     "avg": 18.635,
+     "median": 20,
+     "max": 20
     },
     {
      "rarity": "Leader",
@@ -4047,9 +4047,9 @@
      "variant": "alt",
      "n": 6,
      "nPriced": 6,
-     "avg": 17.295,
+     "avg": 17.232,
      "median": 18.76,
-     "max": 30.68
+     "max": 30.58
     },
     {
      "rarity": "Rare",
@@ -4057,9 +4057,9 @@
      "variant": "alt",
      "n": 6,
      "nPriced": 6,
-     "avg": 11.227,
-     "median": 7.08,
-     "max": 37.56
+     "avg": 11.212,
+     "median": 7.05,
+     "max": 37.68
     },
     {
      "rarity": "Super Rare",
@@ -4067,9 +4067,9 @@
      "variant": "alt",
      "n": 10,
      "nPriced": 10,
-     "avg": 9.421,
+     "avg": 9.373,
      "median": 8.98,
-     "max": 17.03
+     "max": 17.22
     },
     {
      "rarity": "Secret Rare",
@@ -4077,9 +4077,9 @@
      "variant": "base",
      "n": 2,
      "nPriced": 2,
-     "avg": 2.695,
-     "median": 3.25,
-     "max": 3.25
+     "avg": 2.68,
+     "median": 3.21,
+     "max": 3.21
     },
     {
      "rarity": "Super Rare",
@@ -4087,9 +4087,9 @@
      "variant": "base",
      "n": 10,
      "nPriced": 10,
-     "avg": 1.481,
-     "median": 0.77,
-     "max": 4.01
+     "avg": 1.502,
+     "median": 0.81,
+     "max": 3.99
     },
     {
      "rarity": "DON!!",
@@ -4107,9 +4107,9 @@
      "variant": "base",
      "n": 26,
      "nPriced": 26,
-     "avg": 0.216,
+     "avg": 0.215,
      "median": 0.19,
-     "max": 0.46
+     "max": 0.47
     },
     {
      "rarity": "Leader",
@@ -4117,7 +4117,7 @@
      "variant": "base",
      "n": 6,
      "nPriced": 6,
-     "avg": 0.147,
+     "avg": 0.148,
      "median": 0.14,
      "max": 0.18
     },
@@ -4127,7 +4127,7 @@
      "variant": "base",
      "n": 29,
      "nPriced": 29,
-     "avg": 0.115,
+     "avg": 0.112,
      "median": 0.11,
      "max": 0.2
     },
@@ -4161,7 +4161,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "special",
-     "price": 160.62,
+     "price": 158.68,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/617176_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/617176"
     },
@@ -4199,26 +4199,26 @@
      "url": "https://www.tcgplayer.com/product/617174"
     },
     {
-     "id": 617028,
-     "name": "Charlotte Flampe (SP)",
-     "num": "EB01-056",
-     "rarity": "Rare",
-     "printing": null,
-     "variant": "special",
-     "price": 37.58,
-     "image": "https://tcgplayer-cdn.tcgplayer.com/product/617028_in_400x400.jpg",
-     "url": "https://www.tcgplayer.com/product/617028"
-    },
-    {
      "id": 617054,
      "name": "Divine Departure (Parallel)",
      "num": "OP10-019",
      "rarity": "Rare",
      "printing": null,
      "variant": "alt",
-     "price": 37.56,
+     "price": 37.68,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/617054_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/617054"
+    },
+    {
+     "id": 617028,
+     "name": "Charlotte Flampe (SP)",
+     "num": "EB01-056",
+     "rarity": "Rare",
+     "printing": null,
+     "variant": "special",
+     "price": 36.52,
+     "image": "https://tcgplayer-cdn.tcgplayer.com/product/617028_in_400x400.jpg",
+     "url": "https://www.tcgplayer.com/product/617028"
     },
     {
      "id": 620135,
@@ -4238,7 +4238,7 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "alt",
-     "price": 30.68,
+     "price": 30.58,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/617035_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/617035"
     },
@@ -4260,7 +4260,7 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "alt",
-     "price": 20.68,
+     "price": 20.6,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/617058_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/617058"
     },
@@ -4271,7 +4271,7 @@
      "rarity": "Secret Rare",
      "printing": null,
      "variant": "alt",
-     "price": 20.07,
+     "price": 20,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/617170_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/617170"
     },
@@ -4293,7 +4293,7 @@
      "rarity": "Secret Rare",
      "printing": null,
      "variant": "alt",
-     "price": 17.32,
+     "price": 17.27,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/617172_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/617172"
     },
@@ -4304,7 +4304,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "alt",
-     "price": 17.03,
+     "price": 17.22,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/617118_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/617118"
     }
@@ -4318,13 +4318,13 @@
    "pack": {
     "id": 563833,
     "name": "Emperors in the New World - Booster Pack",
-    "market": 16.88,
+    "market": 16.76,
     "url": "https://www.tcgplayer.com/product/563833"
    },
    "sleevedPack": {
     "id": 606604,
     "name": "Emperors in the New World - Sleeved Booster Pack",
-    "market": 36.3,
+    "market": 36.05,
     "url": "https://www.tcgplayer.com/product/606604"
    },
    "box": {
@@ -4333,15 +4333,15 @@
     "market": 587.99,
     "url": "https://www.tcgplayer.com/product/563834"
    },
-   "cards": 162,
+   "cards": 163,
    "buckets": [
     {
      "rarity": "Super Rare",
      "printing": "Normal",
      "variant": "manga",
-     "n": 2,
-     "nPriced": 2,
-     "avg": 1798.485,
+     "n": 3,
+     "nPriced": 3,
+     "avg": 1815.76,
      "median": 1850.31,
      "max": 1850.31
     },
@@ -4381,7 +4381,7 @@
      "variant": "special",
      "n": 4,
      "nPriced": 4,
-     "avg": 431.54,
+     "avg": 430.395,
      "median": 769.11,
      "max": 787.61
     },
@@ -4389,9 +4389,9 @@
      "rarity": "Super Rare",
      "printing": "Normal",
      "variant": "superalt",
-     "n": 2,
-     "nPriced": 2,
-     "avg": 188.175,
+     "n": 3,
+     "nPriced": 3,
+     "avg": 190.507,
      "median": 195.17,
      "max": 195.17
     },
@@ -4431,9 +4431,9 @@
      "variant": "alt",
      "n": 6,
      "nPriced": 6,
-     "avg": 39.15,
-     "median": 44.13,
-     "max": 63.85
+     "avg": 39.033,
+     "median": 44.03,
+     "max": 63.73
     },
     {
      "rarity": "Secret Rare",
@@ -4441,9 +4441,9 @@
      "variant": "alt",
      "n": 2,
      "nPriced": 2,
-     "avg": 33.195,
-     "median": 43.42,
-     "max": 43.42
+     "avg": 33.295,
+     "median": 43.62,
+     "max": 43.62
     },
     {
      "rarity": "Rare",
@@ -4451,9 +4451,9 @@
      "variant": "alt",
      "n": 6,
      "nPriced": 6,
-     "avg": 12.653,
+     "avg": 12.6,
      "median": 12.25,
-     "max": 22.29
+     "max": 21.92
     },
     {
      "rarity": "Secret Rare",
@@ -4461,9 +4461,9 @@
      "variant": "base",
      "n": 2,
      "nPriced": 2,
-     "avg": 11.33,
-     "median": 17.55,
-     "max": 17.55
+     "avg": 11.185,
+     "median": 17.39,
+     "max": 17.39
     },
     {
      "rarity": "Super Rare",
@@ -4471,8 +4471,8 @@
      "variant": "alt",
      "n": 10,
      "nPriced": 10,
-     "avg": 9.106,
-     "median": 7.41,
+     "avg": 9.148,
+     "median": 7.72,
      "max": 22.22
     },
     {
@@ -4481,9 +4481,9 @@
      "variant": "base",
      "n": 2,
      "nPriced": 2,
-     "avg": 4.21,
-     "median": 4.74,
-     "max": 4.74
+     "avg": 4.19,
+     "median": 4.7,
+     "max": 4.7
     },
     {
      "rarity": "Super Rare",
@@ -4491,9 +4491,9 @@
      "variant": "base",
      "n": 10,
      "nPriced": 10,
-     "avg": 0.813,
-     "median": 0.7,
-     "max": 2.55
+     "avg": 0.816,
+     "median": 0.69,
+     "max": 2.5
     },
     {
      "rarity": "DON!!",
@@ -4511,9 +4511,9 @@
      "variant": "base",
      "n": 26,
      "nPriced": 26,
-     "avg": 0.272,
+     "avg": 0.269,
      "median": 0.19,
-     "max": 1.45
+     "max": 1.52
     },
     {
      "rarity": "Leader",
@@ -4521,8 +4521,8 @@
      "variant": "base",
      "n": 6,
      "nPriced": 6,
-     "avg": 0.175,
-     "median": 0.16,
+     "avg": 0.178,
+     "median": 0.17,
      "max": 0.3
     },
     {
@@ -4533,17 +4533,17 @@
      "nPriced": 30,
      "avg": 0.115,
      "median": 0.11,
-     "max": 0.23
+     "max": 0.22
     },
     {
      "rarity": "Common",
      "printing": "Normal",
      "variant": "base",
-     "n": 45,
-     "nPriced": 45,
+     "n": 44,
+     "nPriced": 44,
      "avg": 0.092,
      "median": 0.09,
-     "max": 0.27
+     "max": 0.2764
     },
     {
      "rarity": "Secret Rare",
@@ -4557,6 +4557,17 @@
     }
    ],
    "top": [
+    {
+     "id": 597035,
+     "name": "Marshall.D.Teach (093) (Manga)",
+     "num": "OP09-093",
+     "rarity": "Super Rare",
+     "printing": null,
+     "variant": "manga",
+     "price": 1850.31,
+     "image": "https://tcgplayer-cdn.tcgplayer.com/product/597035_in_400x400.jpg",
+     "url": "https://www.tcgplayer.com/product/597035"
+    },
     {
      "id": 597035,
      "name": "Marshall.D.Teach (093) (Manga)",
@@ -4646,6 +4657,17 @@
      "url": "https://www.tcgplayer.com/product/596927"
     },
     {
+     "id": 596927,
+     "name": "Shanks (004) (Wanted Poster)",
+     "num": "OP09-004",
+     "rarity": "Super Rare",
+     "printing": null,
+     "variant": "superalt",
+     "price": 195.17,
+     "image": "https://tcgplayer-cdn.tcgplayer.com/product/596927_in_400x400.jpg",
+     "url": "https://www.tcgplayer.com/product/596927"
+    },
+    {
      "id": 597037,
      "name": "Marshall.D.Teach (093) (Wanted Poster)",
      "num": "OP09-093",
@@ -4685,7 +4707,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "special",
-     "price": 101.42,
+     "price": 98,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/596916_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/596916"
     },
@@ -4696,31 +4718,9 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "special",
-     "price": 68.02,
+     "price": 66.86,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/596914_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/596914"
-    },
-    {
-     "id": 596997,
-     "name": "Monkey.D.Luffy (061) (Parallel)",
-     "num": "OP09-061",
-     "rarity": "Leader",
-     "printing": null,
-     "variant": "alt",
-     "price": 63.85,
-     "image": "https://tcgplayer-cdn.tcgplayer.com/product/596997_in_400x400.jpg",
-     "url": "https://www.tcgplayer.com/product/596997"
-    },
-    {
-     "id": 596999,
-     "name": "Nico Robin (062) (Parallel)",
-     "num": "OP09-062",
-     "rarity": "Leader",
-     "printing": null,
-     "variant": "alt",
-     "price": 63.1,
-     "image": "https://tcgplayer-cdn.tcgplayer.com/product/596999_in_400x400.jpg",
-     "url": "https://www.tcgplayer.com/product/596999"
     }
    ]
   },
@@ -4747,7 +4747,7 @@
     "market": 913.05,
     "url": "https://www.tcgplayer.com/product/545399"
    },
-   "cards": 328,
+   "cards": 323,
    "buckets": [
     {
      "rarity": "Rare",
@@ -4773,10 +4773,10 @@
      "rarity": "Super Rare",
      "printing": "Normal",
      "variant": "manga",
-     "n": 6,
-     "nPriced": 5,
-     "avg": 1249.4,
-     "median": 735.75,
+     "n": 5,
+     "nPriced": 4,
+     "avg": 1377.813,
+     "median": 1100,
      "max": 3000
     },
     {
@@ -4785,7 +4785,7 @@
      "variant": "special",
      "n": 30,
      "nPriced": 30,
-     "avg": 148.879,
+     "avg": 148.899,
      "median": 101.93,
      "max": 773.19
     },
@@ -4805,7 +4805,7 @@
      "variant": "alt",
      "n": 6,
      "nPriced": 6,
-     "avg": 56.587,
+     "avg": 56.437,
      "median": 36.25,
      "max": 203.02
     },
@@ -4833,21 +4833,11 @@
      "rarity": "Super Rare",
      "printing": "Normal",
      "variant": "alt",
-     "n": 25,
-     "nPriced": 25,
-     "avg": 20.975,
-     "median": 13.46,
-     "max": 109.65
-    },
-    {
-     "rarity": "Uncommon",
-     "printing": "Normal",
-     "variant": "alt",
-     "n": 6,
-     "nPriced": 6,
-     "avg": 16.28,
-     "median": 18.43,
-     "max": 31.41
+     "n": 24,
+     "nPriced": 24,
+     "avg": 21.503,
+     "median": 13.94,
+     "max": 108.89
     },
     {
      "rarity": "Common",
@@ -4855,7 +4845,7 @@
      "variant": "fullart",
      "n": 14,
      "nPriced": 14,
-     "avg": 14.223,
+     "avg": 14.25,
      "median": 5,
      "max": 68.5
     },
@@ -4863,9 +4853,9 @@
      "rarity": "Rare",
      "printing": "Normal",
      "variant": "alt",
-     "n": 22,
-     "nPriced": 22,
-     "avg": 12.362,
+     "n": 21,
+     "nPriced": 21,
+     "avg": 12.532,
      "median": 6.19,
      "max": 76.37
     },
@@ -4873,11 +4863,21 @@
      "rarity": "Uncommon",
      "printing": "Normal",
      "variant": "fullart",
-     "n": 17,
-     "nPriced": 17,
-     "avg": 10.903,
+     "n": 16,
+     "nPriced": 16,
+     "avg": 9.5,
      "median": 6.45,
-     "max": 31.59
+     "max": 29.92
+    },
+    {
+     "rarity": "Uncommon",
+     "printing": "Normal",
+     "variant": "alt",
+     "n": 4,
+     "nPriced": 4,
+     "avg": 8.675,
+     "median": 6.72,
+     "max": 18.27
     },
     {
      "rarity": "Rare",
@@ -4885,7 +4885,7 @@
      "variant": "fullart",
      "n": 15,
      "nPriced": 15,
-     "avg": 5.76,
+     "avg": 5.759,
      "median": 3.4,
      "max": 33.23
     },
@@ -4895,17 +4895,17 @@
      "variant": "base",
      "n": 6,
      "nPriced": 6,
-     "avg": 5.175,
+     "avg": 5.105,
      "median": 2.38,
-     "max": 20.25
+     "max": 19.87
     },
     {
      "rarity": "Rare",
      "printing": "Normal",
      "variant": "textured",
-     "n": 4,
-     "nPriced": 4,
-     "avg": 3.028,
+     "n": 5,
+     "nPriced": 5,
+     "avg": 3.258,
      "median": 2.82,
      "max": 5.62
     },
@@ -4915,9 +4915,9 @@
      "variant": "textured",
      "n": 8,
      "nPriced": 8,
-     "avg": 2.954,
+     "avg": 2.958,
      "median": 3.17,
-     "max": 5.49
+     "max": 5.43
     },
     {
      "rarity": "DON!!",
@@ -4925,9 +4925,9 @@
      "variant": "base",
      "n": 30,
      "nPriced": 30,
-     "avg": 1.779,
-     "median": 1.34,
-     "max": 5.25
+     "avg": 1.775,
+     "median": 1.28,
+     "max": 5.33
     },
     {
      "rarity": "Common",
@@ -4935,9 +4935,9 @@
      "variant": "textured",
      "n": 9,
      "nPriced": 9,
-     "avg": 1.599,
+     "avg": 1.6,
      "median": 1.29,
-     "max": 4.85
+     "max": 4.86
     },
     {
      "rarity": "Super Rare",
@@ -4947,7 +4947,7 @@
      "nPriced": 17,
      "avg": 0.748,
      "median": 0.42,
-     "max": 5.28
+     "max": 5.27
     },
     {
      "rarity": "Promo",
@@ -4965,9 +4965,9 @@
      "variant": "base",
      "n": 1,
      "nPriced": 1,
-     "avg": 0.56,
-     "median": 0.56,
-     "max": 0.56
+     "avg": 0.57,
+     "median": 0.57,
+     "max": 0.57
     },
     {
      "rarity": "Common",
@@ -4975,19 +4975,19 @@
      "variant": "jollyroger",
      "n": 23,
      "nPriced": 23,
-     "avg": 0.404,
+     "avg": 0.412,
      "median": 0.18,
-     "max": 3.93
+     "max": 4.1
     },
     {
      "rarity": "Uncommon",
      "printing": "Normal",
      "variant": "jollyroger",
-     "n": 25,
-     "nPriced": 25,
-     "avg": 0.354,
+     "n": 26,
+     "nPriced": 26,
+     "avg": 0.345,
      "median": 0.29,
-     "max": 1.24
+     "max": 1.22
     },
     {
      "rarity": "Rare",
@@ -4997,7 +4997,7 @@
      "nPriced": 20,
      "avg": 0.33,
      "median": 0.24,
-     "max": 1.29
+     "max": 1.3
     },
     {
      "rarity": "Rare",
@@ -5005,9 +5005,9 @@
      "variant": "base",
      "n": 10,
      "nPriced": 10,
-     "avg": 0.266,
+     "avg": 0.268,
      "median": 0.18,
-     "max": 0.57
+     "max": 0.6
     },
     {
      "rarity": "Promo",
@@ -5023,9 +5023,9 @@
      "rarity": "Uncommon",
      "printing": "Normal",
      "variant": "base",
-     "n": 10,
-     "nPriced": 10,
-     "avg": 0.143,
+     "n": 9,
+     "nPriced": 9,
+     "avg": 0.15,
      "median": 0.11,
      "max": 0.35
     },
@@ -5119,17 +5119,6 @@
      "url": "https://www.tcgplayer.com/product/587960"
     },
     {
-     "id": 587960,
-     "name": "Eustass\"Captain\"Kid (OP05-074) (Manga)",
-     "num": "OP05-074",
-     "rarity": "Super Rare",
-     "printing": null,
-     "variant": "manga",
-     "price": 735.75,
-     "image": "https://tcgplayer-cdn.tcgplayer.com/product/587960_in_400x400.jpg",
-     "url": "https://www.tcgplayer.com/product/587960"
-    },
-    {
      "id": 587958,
      "name": "Sabo (OP04-083) (Manga)",
      "num": "OP04-083",
@@ -5202,9 +5191,20 @@
      "rarity": "DON!!",
      "printing": null,
      "variant": "special",
-     "price": 205.5,
+     "price": 205.81,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/586886_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/586886"
+    },
+    {
+     "id": 586960,
+     "name": "Monkey.D.Luffy (OP05-119) (Alternate Art)",
+     "num": "OP05-119",
+     "rarity": "Secret Rare",
+     "printing": null,
+     "variant": "alt",
+     "price": 203.02,
+     "image": "https://tcgplayer-cdn.tcgplayer.com/product/586960_in_400x400.jpg",
+     "url": "https://www.tcgplayer.com/product/586960"
     }
    ]
   },
@@ -5222,16 +5222,16 @@
    "sleevedPack": {
     "id": 542503,
     "name": "Two Legends - Sleeved Booster Pack",
-    "market": 17.27,
+    "market": 17.38,
     "url": "https://www.tcgplayer.com/product/542503"
    },
    "box": {
     "id": 542504,
     "name": "Two Legends - Booster Box",
-    "market": 230.86,
+    "market": 229.5,
     "url": "https://www.tcgplayer.com/product/542504"
    },
-   "cards": 152,
+   "cards": 155,
    "buckets": [
     {
      "rarity": "Secret Rare",
@@ -5259,9 +5259,9 @@
      "variant": "base",
      "n": 1,
      "nPriced": 1,
-     "avg": 117.33,
-     "median": 117.33,
-     "max": 117.33
+     "avg": 116.83,
+     "median": 116.83,
+     "max": 116.83
     },
     {
      "rarity": "Common",
@@ -5269,7 +5269,7 @@
      "variant": "special",
      "n": 4,
      "nPriced": 4,
-     "avg": 68.403,
+     "avg": 68.493,
      "median": 58.96,
      "max": 140.8
     },
@@ -5289,9 +5289,9 @@
      "variant": "alt",
      "n": 6,
      "nPriced": 6,
-     "avg": 22.388,
+     "avg": 22.213,
      "median": 12.91,
-     "max": 58.7
+     "max": 58.6
     },
     {
      "rarity": "Secret Rare",
@@ -5299,9 +5299,9 @@
      "variant": "alt",
      "n": 2,
      "nPriced": 2,
-     "avg": 11.415,
-     "median": 12.4,
-     "max": 12.4
+     "avg": 11.35,
+     "median": 12.34,
+     "max": 12.34
     },
     {
      "rarity": "Super Rare",
@@ -5309,9 +5309,9 @@
      "variant": "alt",
      "n": 10,
      "nPriced": 10,
-     "avg": 7.467,
-     "median": 6.52,
-     "max": 23.27
+     "avg": 7.434,
+     "median": 6.54,
+     "max": 23.05
     },
     {
      "rarity": "Rare",
@@ -5319,9 +5319,9 @@
      "variant": "alt",
      "n": 6,
      "nPriced": 6,
-     "avg": 5.198,
+     "avg": 5.187,
      "median": 2.54,
-     "max": 17.97
+     "max": 18.05
     },
     {
      "rarity": "DON!!",
@@ -5329,9 +5329,9 @@
      "variant": "base",
      "n": 2,
      "nPriced": 2,
-     "avg": 3.035,
-     "median": 3.19,
-     "max": 3.19
+     "avg": 3.065,
+     "median": 3.23,
+     "max": 3.23
     },
     {
      "rarity": "Secret Rare",
@@ -5339,9 +5339,9 @@
      "variant": "base",
      "n": 2,
      "nPriced": 2,
-     "avg": 2.8,
-     "median": 2.93,
-     "max": 2.93
+     "avg": 2.72,
+     "median": 2.9,
+     "max": 2.9
     },
     {
      "rarity": "Super Rare",
@@ -5349,9 +5349,9 @@
      "variant": "base",
      "n": 10,
      "nPriced": 10,
-     "avg": 0.653,
-     "median": 0.55,
-     "max": 1.43
+     "avg": 0.651,
+     "median": 0.53,
+     "max": 1.49
     },
     {
      "rarity": "DON!!",
@@ -5359,19 +5359,19 @@
      "variant": "alt",
      "n": 1,
      "nPriced": 1,
-     "avg": 0.44,
-     "median": 0.44,
-     "max": 0.44
+     "avg": 0.42,
+     "median": 0.42,
+     "max": 0.42
     },
     {
      "rarity": "Rare",
      "printing": "Normal",
      "variant": "base",
-     "n": 26,
-     "nPriced": 26,
+     "n": 27,
+     "nPriced": 27,
      "avg": 0.215,
      "median": 0.15,
-     "max": 1.49
+     "max": 1.53
     },
     {
      "rarity": "Leader",
@@ -5379,7 +5379,7 @@
      "variant": "base",
      "n": 6,
      "nPriced": 6,
-     "avg": 0.143,
+     "avg": 0.145,
      "median": 0.13,
      "max": 0.21
     },
@@ -5387,9 +5387,9 @@
      "rarity": "Uncommon",
      "printing": "Normal",
      "variant": "base",
-     "n": 30,
-     "nPriced": 30,
-     "avg": 0.098,
+     "n": 32,
+     "nPriced": 32,
+     "avg": 0.097,
      "median": 0.09,
      "max": 0.28
     },
@@ -5401,7 +5401,7 @@
      "nPriced": 43,
      "avg": 0.07,
      "median": 0.06,
-     "max": 0.27
+     "max": 0.28
     }
    ],
    "top": [
@@ -5445,7 +5445,7 @@
      "rarity": "Treasure Rare",
      "printing": null,
      "variant": "base",
-     "price": 117.33,
+     "price": 116.83,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/564551_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/564551"
     },
@@ -5478,7 +5478,7 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "alt",
-     "price": 58.7,
+     "price": 58.6,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/558022_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/558022"
     },
@@ -5489,7 +5489,7 @@
      "rarity": "Common",
      "printing": null,
      "variant": "special",
-     "price": 39.49,
+     "price": 39.85,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/558166_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/558166"
     },
@@ -5500,7 +5500,7 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "alt",
-     "price": 35.32,
+     "price": 34.62,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/558089_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/558089"
     },
@@ -5522,7 +5522,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "alt",
-     "price": 23.27,
+     "price": 23.05,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/558030_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/558030"
     },
@@ -5533,7 +5533,7 @@
      "rarity": "Rare",
      "printing": null,
      "variant": "alt",
-     "price": 17.97,
+     "price": 18.05,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/558099_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/558099"
     },
@@ -5544,7 +5544,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "alt",
-     "price": 14.2,
+     "price": 14.16,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/558146_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/558146"
     },
@@ -5566,7 +5566,7 @@
      "rarity": "Secret Rare",
      "printing": null,
      "variant": "alt",
-     "price": 12.4,
+     "price": 12.34,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/558161_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/558161"
     }
@@ -5580,22 +5580,22 @@
    "pack": {
     "id": 532104,
     "name": "500 Years in the Future - Booster Pack",
-    "market": 9.15,
+    "market": 9.1,
     "url": "https://www.tcgplayer.com/product/532104"
    },
    "sleevedPack": {
     "id": 532105,
     "name": "500 Years in the Future - Sleeved Booster Pack",
-    "market": 27.72,
+    "market": 27.86,
     "url": "https://www.tcgplayer.com/product/532105"
    },
    "box": {
     "id": 532106,
     "name": "500 Years in the Future - Booster Box",
-    "market": 312.84,
+    "market": 302.99,
     "url": "https://www.tcgplayer.com/product/532106"
    },
-   "cards": 151,
+   "cards": 152,
    "buckets": [
     {
      "rarity": "Super Rare",
@@ -5613,9 +5613,9 @@
      "variant": "special",
      "n": 4,
      "nPriced": 4,
-     "avg": 143.455,
+     "avg": 141.785,
      "median": 54.68,
-     "max": 446.91
+     "max": 440.23
     },
     {
      "rarity": "Treasure Rare",
@@ -5623,9 +5623,9 @@
      "variant": "base",
      "n": 1,
      "nPriced": 1,
-     "avg": 85.68,
-     "median": 85.68,
-     "max": 85.68
+     "avg": 86.5,
+     "median": 86.5,
+     "max": 86.5
     },
     {
      "rarity": "Super Rare",
@@ -5633,7 +5633,7 @@
      "variant": "special",
      "n": 2,
      "nPriced": 2,
-     "avg": 42.52,
+     "avg": 42.47,
      "median": 45.91,
      "max": 45.91
     },
@@ -5643,7 +5643,7 @@
      "variant": "alt",
      "n": 6,
      "nPriced": 6,
-     "avg": 33.505,
+     "avg": 33.388,
      "median": 33.64,
      "max": 79.3
     },
@@ -5653,9 +5653,9 @@
      "variant": "alt",
      "n": 10,
      "nPriced": 10,
-     "avg": 9.263,
+     "avg": 9.229,
      "median": 6.27,
-     "max": 23.83
+     "max": 23.81
     },
     {
      "rarity": "Secret Rare",
@@ -5663,9 +5663,9 @@
      "variant": "alt",
      "n": 2,
      "nPriced": 2,
-     "avg": 8.795,
-     "median": 11.43,
-     "max": 11.43
+     "avg": 8.63,
+     "median": 11.1,
+     "max": 11.1
     },
     {
      "rarity": "DON!!",
@@ -5673,9 +5673,9 @@
      "variant": "base",
      "n": 2,
      "nPriced": 2,
-     "avg": 6.82,
-     "median": 9.69,
-     "max": 9.69
+     "avg": 6.815,
+     "median": 9.68,
+     "max": 9.68
     },
     {
      "rarity": "Rare",
@@ -5683,7 +5683,7 @@
      "variant": "alt",
      "n": 6,
      "nPriced": 6,
-     "avg": 5.95,
+     "avg": 5.927,
      "median": 5.49,
      "max": 15.58
     },
@@ -5693,9 +5693,9 @@
      "variant": "base",
      "n": 2,
      "nPriced": 2,
-     "avg": 1.065,
-     "median": 1.1,
-     "max": 1.1
+     "avg": 1.09,
+     "median": 1.16,
+     "max": 1.16
     },
     {
      "rarity": "Super Rare",
@@ -5703,9 +5703,9 @@
      "variant": "base",
      "n": 10,
      "nPriced": 10,
-     "avg": 0.853,
+     "avg": 0.836,
      "median": 0.75,
-     "max": 2.39
+     "max": 2.28
     },
     {
      "rarity": "DON!!",
@@ -5713,19 +5713,19 @@
      "variant": "alt",
      "n": 1,
      "nPriced": 1,
-     "avg": 0.51,
-     "median": 0.51,
-     "max": 0.51
+     "avg": 0.48,
+     "median": 0.48,
+     "max": 0.48
     },
     {
      "rarity": "Rare",
      "printing": "Normal",
      "variant": "base",
-     "n": 26,
-     "nPriced": 26,
-     "avg": 0.304,
+     "n": 25,
+     "nPriced": 25,
+     "avg": 0.305,
      "median": 0.21,
-     "max": 1.79
+     "max": 1.66
     },
     {
      "rarity": "Leader",
@@ -5733,8 +5733,8 @@
      "variant": "base",
      "n": 6,
      "nPriced": 6,
-     "avg": 0.16,
-     "median": 0.16,
+     "avg": 0.155,
+     "median": 0.15,
      "max": 0.22
     },
     {
@@ -5743,7 +5743,7 @@
      "variant": "base",
      "n": 28,
      "nPriced": 28,
-     "avg": 0.124,
+     "avg": 0.125,
      "median": 0.12,
      "max": 0.26
     },
@@ -5751,11 +5751,11 @@
      "rarity": "Common",
      "printing": "Normal",
      "variant": "base",
-     "n": 44,
-     "nPriced": 44,
-     "avg": 0.092,
+     "n": 46,
+     "nPriced": 46,
+     "avg": 0.09,
      "median": 0.08,
-     "max": 0.32
+     "max": 0.35
     }
    ],
    "top": [
@@ -5777,7 +5777,7 @@
      "rarity": "Rare",
      "printing": null,
      "variant": "special",
-     "price": 446.91,
+     "price": 440.23,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/545927_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/545927"
     },
@@ -5788,7 +5788,7 @@
      "rarity": "Treasure Rare",
      "printing": null,
      "variant": "base",
-     "price": 85.68,
+     "price": 86.5,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/555691_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/555691"
     },
@@ -5832,7 +5832,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "special",
-     "price": 39.13,
+     "price": 39.03,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/545925_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/545925"
     },
@@ -5887,7 +5887,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "alt",
-     "price": 23.83,
+     "price": 23.81,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/545840_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/545840"
     },
@@ -5898,7 +5898,7 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "alt",
-     "price": 23.71,
+     "price": 23.48,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/545850_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/545850"
     },
@@ -5920,7 +5920,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "alt",
-     "price": 15.27,
+     "price": 15.1,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/545881_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/545881"
     }
@@ -5934,7 +5934,7 @@
    "pack": {
     "id": 521160,
     "name": "Memorial Collection - Booster Pack",
-    "market": 44.79,
+    "market": 44.97,
     "url": "https://www.tcgplayer.com/product/521160"
    },
    "sleevedPack": null,
@@ -5944,7 +5944,7 @@
     "market": 854.4,
     "url": "https://www.tcgplayer.com/product/521161"
    },
-   "cards": 79,
+   "cards": 80,
    "buckets": [
     {
      "rarity": "Super Rare",
@@ -5962,9 +5962,9 @@
      "variant": "alt",
      "n": 1,
      "nPriced": 1,
-     "avg": 92,
-     "median": 92,
-     "max": 92
+     "avg": 89.52,
+     "median": 89.52,
+     "max": 89.52
     },
     {
      "rarity": "Leader",
@@ -5972,9 +5972,9 @@
      "variant": "alt",
      "n": 3,
      "nPriced": 3,
-     "avg": 26.267,
+     "avg": 26.287,
      "median": 21.11,
-     "max": 41.43
+     "max": 41.49
     },
     {
      "rarity": "Super Rare",
@@ -5982,8 +5982,8 @@
      "variant": "alt",
      "n": 8,
      "nPriced": 8,
-     "avg": 23.008,
-     "median": 16.79,
+     "avg": 22.916,
+     "median": 16.37,
      "max": 94.4
     },
     {
@@ -5992,9 +5992,9 @@
      "variant": "alt",
      "n": 6,
      "nPriced": 6,
-     "avg": 14.845,
-     "median": 12.9,
-     "max": 36.66
+     "avg": 14.677,
+     "median": 12.6,
+     "max": 36.96
     },
     {
      "rarity": "Secret Rare",
@@ -6002,9 +6002,9 @@
      "variant": "base",
      "n": 1,
      "nPriced": 1,
-     "avg": 12.39,
-     "median": 12.39,
-     "max": 12.39
+     "avg": 12,
+     "median": 12,
+     "max": 12
     },
     {
      "rarity": "Super Rare",
@@ -6012,9 +6012,9 @@
      "variant": "base",
      "n": 8,
      "nPriced": 8,
-     "avg": 3.903,
+     "avg": 3.886,
      "median": 2,
-     "max": 20.64
+     "max": 20.62
     },
     {
      "rarity": "Rare",
@@ -6022,9 +6022,9 @@
      "variant": "base",
      "n": 21,
      "nPriced": 21,
-     "avg": 1.586,
+     "avg": 1.537,
      "median": 0.5,
-     "max": 16.4
+     "max": 15.6
     },
     {
      "rarity": "Leader",
@@ -6040,9 +6040,9 @@
      "rarity": "Common",
      "printing": "Normal",
      "variant": "base",
-     "n": 27,
-     "nPriced": 27,
-     "avg": 0.09,
+     "n": 28,
+     "nPriced": 28,
+     "avg": 0.089,
      "median": 0.07,
      "max": 0.17
     }
@@ -6077,7 +6077,7 @@
      "rarity": "Secret Rare",
      "printing": null,
      "variant": "alt",
-     "price": 92,
+     "price": 89.52,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/544602_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/544602"
     },
@@ -6088,7 +6088,7 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "alt",
-     "price": 41.43,
+     "price": 41.49,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/544524_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/544524"
     },
@@ -6099,7 +6099,7 @@
      "rarity": "Rare",
      "printing": null,
      "variant": "alt",
-     "price": 36.66,
+     "price": 36.96,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/544558_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/544558"
     },
@@ -6132,7 +6132,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "base",
-     "price": 20.64,
+     "price": 20.62,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/544530_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/544530"
     },
@@ -6143,7 +6143,7 @@
      "rarity": "Rare",
      "printing": null,
      "variant": "alt",
-     "price": 18.8,
+     "price": 17.92,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/544541_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/544541"
     },
@@ -6165,20 +6165,9 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "alt",
-     "price": 16.79,
+     "price": 16.37,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/544581_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/544581"
-    },
-    {
-     "id": 544557,
-     "name": "Mr. 1 (Daz.Bonez)",
-     "num": "EB01-027",
-     "rarity": "Rare",
-     "printing": null,
-     "variant": "base",
-     "price": 16.4,
-     "image": "https://tcgplayer-cdn.tcgplayer.com/product/544557_in_400x400.jpg",
-     "url": "https://www.tcgplayer.com/product/544557"
     },
     {
      "id": 544574,
@@ -6192,13 +6181,24 @@
      "url": "https://www.tcgplayer.com/product/544574"
     },
     {
+     "id": 544557,
+     "name": "Mr. 1 (Daz.Bonez)",
+     "num": "EB01-027",
+     "rarity": "Rare",
+     "printing": null,
+     "variant": "base",
+     "price": 15.6,
+     "image": "https://tcgplayer-cdn.tcgplayer.com/product/544557_in_400x400.jpg",
+     "url": "https://www.tcgplayer.com/product/544557"
+    },
+    {
      "id": 544563,
      "name": "Kalifa (Alternate Art)",
      "num": "EB01-031",
      "rarity": "Rare",
      "printing": null,
      "variant": "alt",
-     "price": 12.9,
+     "price": 12.6,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/544563_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/544563"
     },
@@ -6209,7 +6209,7 @@
      "rarity": "Secret Rare",
      "printing": null,
      "variant": "base",
-     "price": 12.39,
+     "price": 12,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/544601_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/544601"
     }
@@ -6223,22 +6223,22 @@
    "pack": {
     "id": 515077,
     "name": "Wings of the Captain - Booster Pack",
-    "market": 14.52,
+    "market": 14.42,
     "url": "https://www.tcgplayer.com/product/515077"
    },
    "sleevedPack": {
     "id": 543371,
     "name": "Wings of the Captain - Sleeved Booster Pack",
-    "market": 28.62,
+    "market": 28.98,
     "url": "https://www.tcgplayer.com/product/543371"
    },
    "box": {
     "id": 515080,
     "name": "Wings of the Captain - Booster Box",
-    "market": 373.01,
+    "market": 369.53,
     "url": "https://www.tcgplayer.com/product/515080"
    },
-   "cards": 157,
+   "cards": 154,
    "buckets": [
     {
      "rarity": "Secret Rare",
@@ -6256,9 +6256,9 @@
      "variant": "base",
      "n": 1,
      "nPriced": 1,
-     "avg": 162.22,
-     "median": 162.22,
-     "max": 162.22
+     "avg": 162.4,
+     "median": 162.4,
+     "max": 162.4
     },
     {
      "rarity": "Uncommon",
@@ -6276,7 +6276,7 @@
      "variant": "special",
      "n": 5,
      "nPriced": 5,
-     "avg": 90.824,
+     "avg": 90.776,
      "median": 56.28,
      "max": 205.43
     },
@@ -6294,20 +6294,20 @@
      "rarity": "Leader",
      "printing": "Normal",
      "variant": "alt",
-     "n": 7,
-     "nPriced": 7,
-     "avg": 27.853,
-     "median": 32.75,
+     "n": 6,
+     "nPriced": 6,
+     "avg": 31.492,
+     "median": 32.89,
      "max": 61.4
     },
     {
      "rarity": "Super Rare",
      "printing": "Normal",
      "variant": "alt",
-     "n": 10,
-     "nPriced": 10,
-     "avg": 9.739,
-     "median": 8.31,
+     "n": 9,
+     "nPriced": 9,
+     "avg": 9.063,
+     "median": 4.98,
      "max": 31.56
     },
     {
@@ -6316,7 +6316,7 @@
      "variant": "alt",
      "n": 6,
      "nPriced": 6,
-     "avg": 6.295,
+     "avg": 6.213,
      "median": 7.08,
      "max": 12.88
     },
@@ -6326,9 +6326,9 @@
      "variant": "base",
      "n": 2,
      "nPriced": 2,
-     "avg": 4.265,
-     "median": 4.96,
-     "max": 4.96
+     "avg": 4.557,
+     "median": 4.983,
+     "max": 4.9832
     },
     {
      "rarity": "DON!!",
@@ -6336,7 +6336,7 @@
      "variant": "base",
      "n": 2,
      "nPriced": 2,
-     "avg": 2.875,
+     "avg": 2.88,
      "median": 4.19,
      "max": 4.19
     },
@@ -6346,9 +6346,9 @@
      "variant": "base",
      "n": 10,
      "nPriced": 10,
-     "avg": 0.674,
-     "median": 0.65,
-     "max": 1.62
+     "avg": 0.667,
+     "median": 0.64,
+     "max": 1.56
     },
     {
      "rarity": "DON!!",
@@ -6356,9 +6356,9 @@
      "variant": "alt",
      "n": 1,
      "nPriced": 1,
-     "avg": 0.5,
-     "median": 0.5,
-     "max": 0.5
+     "avg": 0.48,
+     "median": 0.48,
+     "max": 0.48
     },
     {
      "rarity": "Rare",
@@ -6366,9 +6366,9 @@
      "variant": "base",
      "n": 26,
      "nPriced": 26,
-     "avg": 0.472,
-     "median": 0.2,
-     "max": 3.45
+     "avg": 0.468,
+     "median": 0.19,
+     "max": 3.53
     },
     {
      "rarity": "Leader",
@@ -6376,16 +6376,16 @@
      "variant": "base",
      "n": 6,
      "nPriced": 6,
-     "avg": 0.173,
-     "median": 0.19,
-     "max": 0.2
+     "avg": 0.168,
+     "median": 0.18,
+     "max": 0.19
     },
     {
      "rarity": "Uncommon",
      "printing": "Normal",
      "variant": "base",
-     "n": 32,
-     "nPriced": 32,
+     "n": 30,
+     "nPriced": 30,
      "avg": 0.104,
      "median": 0.1,
      "max": 0.2
@@ -6394,9 +6394,9 @@
      "rarity": "Common",
      "printing": "Normal",
      "variant": "base",
-     "n": 45,
-     "nPriced": 45,
-     "avg": 0.082,
+     "n": 46,
+     "nPriced": 46,
+     "avg": 0.083,
      "median": 0.08,
      "max": 0.17
     }
@@ -6431,7 +6431,7 @@
      "rarity": "Treasure Rare",
      "printing": null,
      "variant": "base",
-     "price": 162.22,
+     "price": 162.4,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/541664_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/541664"
     },
@@ -6519,7 +6519,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "special",
-     "price": 33.31,
+     "price": 33.07,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/541669_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/541669"
     },
@@ -6530,7 +6530,7 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "alt",
-     "price": 32.96,
+     "price": 32.89,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/541007_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/541007"
     },
@@ -6583,7 +6583,7 @@
    "sleevedPack": {
     "id": 531575,
     "name": "Awakening of the New Era - Sleeved Booster Pack",
-    "market": 84.96,
+    "market": 84.82,
     "url": "https://www.tcgplayer.com/product/531575"
    },
    "box": {
@@ -6592,7 +6592,7 @@
     "market": 1005.81,
     "url": "https://www.tcgplayer.com/product/498734"
    },
-   "cards": 157,
+   "cards": 156,
    "buckets": [
     {
      "rarity": "Super Rare",
@@ -6610,9 +6610,9 @@
      "variant": "special",
      "n": 1,
      "nPriced": 1,
-     "avg": 490.97,
-     "median": 490.97,
-     "max": 490.97
+     "avg": 486.68,
+     "median": 486.68,
+     "max": 486.68
     },
     {
      "rarity": "Secret Rare",
@@ -6630,9 +6630,9 @@
      "variant": "alt",
      "n": 2,
      "nPriced": 2,
-     "avg": 76.355,
-     "median": 144.1,
-     "max": 144.1
+     "avg": 75.26,
+     "median": 141.89,
+     "max": 141.89
     },
     {
      "rarity": "Super Rare",
@@ -6650,7 +6650,7 @@
      "variant": "alt",
      "n": 6,
      "nPriced": 6,
-     "avg": 26.007,
+     "avg": 25.977,
      "median": 23.62,
      "max": 49
     },
@@ -6660,19 +6660,19 @@
      "variant": "base",
      "n": 2,
      "nPriced": 2,
-     "avg": 12.045,
-     "median": 22.77,
-     "max": 22.77
+     "avg": 11.565,
+     "median": 21.75,
+     "max": 21.75
     },
     {
      "rarity": "Super Rare",
      "printing": "Normal",
      "variant": "alt",
-     "n": 12,
+     "n": 13,
      "nPriced": 11,
-     "avg": 6.872,
+     "avg": 6.797,
      "median": 4.49,
-     "max": 27.79
+     "max": 27.4
     },
     {
      "rarity": "Rare",
@@ -6680,7 +6680,7 @@
      "variant": "alt",
      "n": 6,
      "nPriced": 6,
-     "avg": 5.703,
+     "avg": 5.697,
      "median": 4.82,
      "max": 18.41
     },
@@ -6700,9 +6700,9 @@
      "variant": "base",
      "n": 1,
      "nPriced": 1,
-     "avg": 3.74,
-     "median": 3.74,
-     "max": 3.74
+     "avg": 3.76,
+     "median": 3.76,
+     "max": 3.76
     },
     {
      "rarity": "DON!!",
@@ -6710,9 +6710,9 @@
      "variant": "alt",
      "n": 1,
      "nPriced": 1,
-     "avg": 0.9,
-     "median": 0.9,
-     "max": 0.9
+     "avg": 0.82,
+     "median": 0.82,
+     "max": 0.82
     },
     {
      "rarity": "Super Rare",
@@ -6722,7 +6722,7 @@
      "nPriced": 10,
      "avg": 0.367,
      "median": 0.36,
-     "max": 0.51
+     "max": 0.52
     },
     {
      "rarity": "Leader",
@@ -6730,9 +6730,9 @@
      "variant": "base",
      "n": 6,
      "nPriced": 6,
-     "avg": 0.225,
-     "median": 0.21,
-     "max": 0.4
+     "avg": 0.227,
+     "median": 0.2,
+     "max": 0.41
     },
     {
      "rarity": "Rare",
@@ -6740,9 +6740,9 @@
      "variant": "base",
      "n": 26,
      "nPriced": 26,
-     "avg": 0.218,
-     "median": 0.19,
-     "max": 0.56
+     "avg": 0.22,
+     "median": 0.2,
+     "max": 0.63
     },
     {
      "rarity": "Uncommon",
@@ -6752,27 +6752,17 @@
      "nPriced": 30,
      "avg": 0.137,
      "median": 0.13,
-     "max": 0.36
+     "max": 0.35
     },
     {
      "rarity": "Common",
      "printing": "Normal",
      "variant": "base",
-     "n": 45,
-     "nPriced": 45,
-     "avg": 0.095,
+     "n": 44,
+     "nPriced": 44,
+     "avg": 0.097,
      "median": 0.08,
-     "max": 0.23
-    },
-    {
-     "rarity": "Secret Rare",
-     "printing": "Normal",
-     "variant": "manga",
-     "n": 1,
-     "nPriced": 0,
-     "avg": null,
-     "median": null,
-     "max": null
+     "max": 0.27
     }
    ],
    "top": [
@@ -6805,7 +6795,7 @@
      "rarity": "Rare",
      "printing": null,
      "variant": "special",
-     "price": 490.97,
+     "price": 486.68,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/527035_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/527035"
     },
@@ -6838,7 +6828,7 @@
      "rarity": "Secret Rare",
      "printing": null,
      "variant": "alt",
-     "price": 144.1,
+     "price": 141.89,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/530122_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/530122"
     },
@@ -6893,7 +6883,7 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "alt",
-     "price": 39.88,
+     "price": 39.89,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/527014_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/527014"
     },
@@ -6904,7 +6894,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "alt",
-     "price": 27.79,
+     "price": 27.4,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/527027_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/527027"
     },
@@ -6926,7 +6916,7 @@
      "rarity": "Secret Rare",
      "printing": null,
      "variant": "base",
-     "price": 22.77,
+     "price": 21.75,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/527024_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/527024"
     },
@@ -6957,7 +6947,7 @@
    "sleevedPack": {
     "id": 531777,
     "name": "Kingdoms of Intrigue - Sleeved Booster Pack",
-    "market": 52.07,
+    "market": 51.89,
     "url": "https://www.tcgplayer.com/product/531777"
    },
    "box": {
@@ -6966,7 +6956,7 @@
     "market": 482.02,
     "url": "https://www.tcgplayer.com/product/485833"
    },
-   "cards": 157,
+   "cards": 156,
    "buckets": [
     {
      "rarity": "Super Rare",
@@ -6982,10 +6972,10 @@
      "rarity": "Super Rare",
      "printing": "Normal",
      "variant": "special",
-     "n": 4,
-     "nPriced": 4,
-     "avg": 322.655,
-     "median": 139.17,
+     "n": 5,
+     "nPriced": 5,
+     "avg": 279.684,
+     "median": 108.21,
      "max": 1071.57
     },
     {
@@ -6994,8 +6984,8 @@
      "variant": "alt",
      "n": 6,
      "nPriced": 6,
-     "avg": 33.182,
-     "median": 39.33,
+     "avg": 33.04,
+     "median": 39.11,
      "max": 63.25
     },
     {
@@ -7014,7 +7004,7 @@
      "variant": "alt",
      "n": 10,
      "nPriced": 10,
-     "avg": 8.267,
+     "avg": 8.251,
      "median": 7.02,
      "max": 21.86
     },
@@ -7024,9 +7014,9 @@
      "variant": "base",
      "n": 2,
      "nPriced": 2,
-     "avg": 4.49,
-     "median": 4.63,
-     "max": 4.63
+     "avg": 4.495,
+     "median": 4.64,
+     "max": 4.64
     },
     {
      "rarity": "Secret Rare",
@@ -7034,9 +7024,9 @@
      "variant": "base",
      "n": 2,
      "nPriced": 2,
-     "avg": 3.965,
-     "median": 5.81,
-     "max": 5.81
+     "avg": 4.035,
+     "median": 5.9,
+     "max": 5.9
     },
     {
      "rarity": "Rare",
@@ -7044,19 +7034,9 @@
      "variant": "alt",
      "n": 6,
      "nPriced": 6,
-     "avg": 2.415,
+     "avg": 2.408,
      "median": 2.66,
-     "max": 3.12
-    },
-    {
-     "rarity": "DON!!",
-     "printing": "Normal",
-     "variant": "alt",
-     "n": 1,
-     "nPriced": 1,
-     "avg": 0.65,
-     "median": 0.65,
-     "max": 0.65
+     "max": 3.13
     },
     {
      "rarity": "Super Rare",
@@ -7064,17 +7044,27 @@
      "variant": "base",
      "n": 10,
      "nPriced": 10,
-     "avg": 0.644,
-     "median": 0.46,
-     "max": 1.86
+     "avg": 0.662,
+     "median": 0.49,
+     "max": 1.92
+    },
+    {
+     "rarity": "DON!!",
+     "printing": "Normal",
+     "variant": "alt",
+     "n": 1,
+     "nPriced": 1,
+     "avg": 0.59,
+     "median": 0.59,
+     "max": 0.59
     },
     {
      "rarity": "Rare",
      "printing": "Normal",
      "variant": "base",
-     "n": 29,
-     "nPriced": 29,
-     "avg": 0.345,
+     "n": 28,
+     "nPriced": 28,
+     "avg": 0.35,
      "median": 0.15,
      "max": 3.96
     },
@@ -7082,9 +7072,9 @@
      "rarity": "Uncommon",
      "printing": "Normal",
      "variant": "base",
-     "n": 31,
-     "nPriced": 31,
-     "avg": 0.185,
+     "n": 32,
+     "nPriced": 32,
+     "avg": 0.18,
      "median": 0.1,
      "max": 2.01
     },
@@ -7094,18 +7084,18 @@
      "variant": "base",
      "n": 6,
      "nPriced": 6,
-     "avg": 0.158,
-     "median": 0.16,
-     "max": 0.19
+     "avg": 0.147,
+     "median": 0.15,
+     "max": 0.18
     },
     {
      "rarity": "Common",
      "printing": "Normal",
      "variant": "base",
-     "n": 47,
-     "nPriced": 47,
-     "avg": 0.103,
-     "median": 0.09,
+     "n": 45,
+     "nPriced": 45,
+     "avg": 0.102,
+     "median": 0.08,
      "max": 0.51
     }
    ],
@@ -7139,9 +7129,20 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "special",
-     "price": 139.17,
+     "price": 138.97,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/516554_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/516554"
+    },
+    {
+     "id": 516553,
+     "name": "Edward.Newgate (SP)",
+     "num": "OP02-004",
+     "rarity": "Super Rare",
+     "printing": null,
+     "variant": "special",
+     "price": 108.21,
+     "image": "https://tcgplayer-cdn.tcgplayer.com/product/516553_in_400x400.jpg",
+     "url": "https://www.tcgplayer.com/product/516553"
     },
     {
      "id": 510774,
@@ -7172,7 +7173,7 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "alt",
-     "price": 40.59,
+     "price": 40.06,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/510897_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/510897"
     },
@@ -7183,7 +7184,7 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "alt",
-     "price": 39.33,
+     "price": 39.11,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/510994_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/510994"
     },
@@ -7194,7 +7195,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "special",
-     "price": 39.12,
+     "price": 38.91,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/516557_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/516557"
     },
@@ -7205,7 +7206,7 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "alt",
-     "price": 29.65,
+     "price": 29.69,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/511766_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/511766"
     },
@@ -7238,7 +7239,7 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "alt",
-     "price": 15.04,
+     "price": 14.95,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/510996_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/510996"
     },
@@ -7263,17 +7264,6 @@
      "price": 12.12,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/515279_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/515279"
-    },
-    {
-     "id": 511401,
-     "name": "Queen (040) (Alternate Art)",
-     "num": "OP04-040",
-     "rarity": "Leader",
-     "printing": null,
-     "variant": "alt",
-     "price": 11.23,
-     "image": "https://tcgplayer-cdn.tcgplayer.com/product/511401_in_400x400.jpg",
-     "url": "https://www.tcgplayer.com/product/511401"
     }
    ]
   },
@@ -7285,13 +7275,13 @@
    "pack": {
     "id": 477175,
     "name": "Pillars of Strength - Booster Pack",
-    "market": 15.02,
+    "market": 15.04,
     "url": "https://www.tcgplayer.com/product/477175"
    },
    "sleevedPack": {
     "id": 531776,
     "name": "Pillars of Strength - Sleeved Booster Pack",
-    "market": 41.24,
+    "market": 41.91,
     "url": "https://www.tcgplayer.com/product/531776"
    },
    "box": {
@@ -7300,7 +7290,7 @@
     "market": 479.01,
     "url": "https://www.tcgplayer.com/product/477176"
    },
-   "cards": 154,
+   "cards": 159,
    "buckets": [
     {
      "rarity": "Secret Rare",
@@ -7318,18 +7308,18 @@
      "variant": "superalt",
      "n": 4,
      "nPriced": 4,
-     "avg": 130.068,
+     "avg": 129.227,
      "median": 82.97,
-     "max": 316.17
+     "max": 312.81
     },
     {
      "rarity": "Leader",
      "printing": "Normal",
      "variant": "alt",
-     "n": 8,
-     "nPriced": 8,
-     "avg": 69.374,
-     "median": 31.87,
+     "n": 9,
+     "nPriced": 9,
+     "avg": 63.921,
+     "median": 30.3,
      "max": 262.6
     },
     {
@@ -7348,9 +7338,9 @@
      "variant": "base",
      "n": 2,
      "nPriced": 2,
-     "avg": 7.66,
-     "median": 13.24,
-     "max": 13.24
+     "avg": 7.64,
+     "median": 13.25,
+     "max": 13.25
     },
     {
      "rarity": "Rare",
@@ -7358,17 +7348,17 @@
      "variant": "alt",
      "n": 6,
      "nPriced": 6,
-     "avg": 6.885,
+     "avg": 6.902,
      "median": 6.61,
-     "max": 11.97
+     "max": 11.99
     },
     {
      "rarity": "Super Rare",
      "printing": "Normal",
      "variant": "alt",
-     "n": 10,
-     "nPriced": 10,
-     "avg": 4.649,
+     "n": 11,
+     "nPriced": 11,
+     "avg": 4.645,
      "median": 4.72,
      "max": 9.89
     },
@@ -7388,7 +7378,7 @@
      "variant": "base",
      "n": 10,
      "nPriced": 10,
-     "avg": 0.636,
+     "avg": 0.655,
      "median": 0.52,
      "max": 1.85
     },
@@ -7396,9 +7386,9 @@
      "rarity": "Leader",
      "printing": "Normal",
      "variant": "base",
-     "n": 7,
-     "nPriced": 7,
-     "avg": 0.33,
+     "n": 8,
+     "nPriced": 8,
+     "avg": 0.308,
      "median": 0.21,
      "max": 0.99
     },
@@ -7406,11 +7396,11 @@
      "rarity": "Rare",
      "printing": "Normal",
      "variant": "base",
-     "n": 26,
-     "nPriced": 26,
-     "avg": 0.18,
-     "median": 0.17,
-     "max": 0.33
+     "n": 27,
+     "nPriced": 27,
+     "avg": 0.179,
+     "median": 0.16,
+     "max": 0.35
     },
     {
      "rarity": "Uncommon",
@@ -7418,7 +7408,7 @@
      "variant": "base",
      "n": 32,
      "nPriced": 32,
-     "avg": 0.128,
+     "avg": 0.131,
      "median": 0.12,
      "max": 0.25
     },
@@ -7426,11 +7416,11 @@
      "rarity": "Common",
      "printing": "Normal",
      "variant": "base",
-     "n": 45,
-     "nPriced": 45,
+     "n": 46,
+     "nPriced": 46,
      "avg": 0.089,
      "median": 0.09,
-     "max": 0.13
+     "max": 0.14
     }
    ],
    "top": [
@@ -7452,7 +7442,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "superalt",
-     "price": 316.17,
+     "price": 312.81,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/501678_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/501678"
     },
@@ -7589,15 +7579,15 @@
      "url": "https://www.tcgplayer.com/product/498039"
     },
     {
-     "id": 500122,
-     "name": "Charlotte Katakuri (123) (Alternate Art)",
-     "num": "OP03-123",
-     "rarity": "Secret Rare",
+     "id": 498039,
+     "name": "Kuro (Alternate Art)",
+     "num": "OP03-021",
+     "rarity": "Leader",
      "printing": null,
      "variant": "alt",
-     "price": 13.6,
-     "image": "https://tcgplayer-cdn.tcgplayer.com/product/500122_in_400x400.jpg",
-     "url": "https://www.tcgplayer.com/product/500122"
+     "price": 20.3,
+     "image": "https://tcgplayer-cdn.tcgplayer.com/product/498039_in_400x400.jpg",
+     "url": "https://www.tcgplayer.com/product/498039"
     }
    ]
   },
@@ -7609,13 +7599,13 @@
    "pack": {
     "id": 455865,
     "name": "Paramount War - Booster Pack",
-    "market": 26.16,
+    "market": 26.15,
     "url": "https://www.tcgplayer.com/product/455865"
    },
    "sleevedPack": {
     "id": 531775,
     "name": "Paramount War - Sleeved Booster Pack",
-    "market": 31.48,
+    "market": 31.32,
     "url": "https://www.tcgplayer.com/product/531775"
    },
    "box": {
@@ -7624,16 +7614,16 @@
     "market": 499.14,
     "url": "https://www.tcgplayer.com/product/455866"
    },
-   "cards": 158,
+   "cards": 156,
    "buckets": [
     {
      "rarity": "Leader",
      "printing": "Normal",
      "variant": "alt",
-     "n": 9,
-     "nPriced": 9,
-     "avg": 61.988,
-     "median": 39.38,
+     "n": 8,
+     "nPriced": 8,
+     "avg": 64.814,
+     "median": 77.39,
      "max": 111.18
     },
     {
@@ -7652,9 +7642,9 @@
      "variant": "alt",
      "n": 10,
      "nPriced": 10,
-     "avg": 17.033,
+     "avg": 17.025,
      "median": 10.13,
-     "max": 43.35
+     "max": 43.27
     },
     {
      "rarity": "Secret Rare",
@@ -7672,8 +7662,8 @@
      "variant": "alt",
      "n": 6,
      "nPriced": 6,
-     "avg": 9.023,
-     "median": 8.72,
+     "avg": 9.013,
+     "median": 8.66,
      "max": 17.84
     },
     {
@@ -7682,9 +7672,9 @@
      "variant": "base",
      "n": 2,
      "nPriced": 2,
-     "avg": 4.89,
-     "median": 7.81,
-     "max": 7.81
+     "avg": 4.88,
+     "median": 7.79,
+     "max": 7.79
     },
     {
      "rarity": "DON!!",
@@ -7692,9 +7682,9 @@
      "variant": "manga",
      "n": 1,
      "nPriced": 1,
-     "avg": 2.02,
-     "median": 2.02,
-     "max": 2.02
+     "avg": 2.03,
+     "median": 2.03,
+     "max": 2.03
     },
     {
      "rarity": "Super Rare",
@@ -7702,19 +7692,9 @@
      "variant": "base",
      "n": 10,
      "nPriced": 10,
-     "avg": 1.043,
+     "avg": 1.053,
      "median": 0.68,
-     "max": 3.7
-    },
-    {
-     "rarity": "Leader",
-     "printing": "Normal",
-     "variant": "base",
-     "n": 8,
-     "nPriced": 8,
-     "avg": 0.214,
-     "median": 0.2,
-     "max": 0.31
+     "max": 3.79
     },
     {
      "rarity": "Rare",
@@ -7722,9 +7702,19 @@
      "variant": "base",
      "n": 26,
      "nPriced": 26,
-     "avg": 0.21,
+     "avg": 0.212,
      "median": 0.19,
-     "max": 0.45
+     "max": 0.48
+    },
+    {
+     "rarity": "Leader",
+     "printing": "Normal",
+     "variant": "base",
+     "n": 8,
+     "nPriced": 8,
+     "avg": 0.205,
+     "median": 0.2,
+     "max": 0.3
     },
     {
      "rarity": "DON!!",
@@ -7740,10 +7730,10 @@
      "rarity": "Uncommon",
      "printing": "Normal",
      "variant": "base",
-     "n": 31,
-     "nPriced": 31,
-     "avg": 0.141,
-     "median": 0.13,
+     "n": 30,
+     "nPriced": 30,
+     "avg": 0.142,
+     "median": 0.14,
      "max": 0.22
     },
     {
@@ -7820,7 +7810,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "alt",
-     "price": 43.35,
+     "price": 43.27,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/482429_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/482429"
     },
@@ -7834,17 +7824,6 @@
      "price": 41.18,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/486333_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/486333"
-    },
-    {
-     "id": 483949,
-     "name": "Emporio.Ivankov (049) (Alternate Art)",
-     "num": "OP02-049",
-     "rarity": "Leader",
-     "printing": null,
-     "variant": "alt",
-     "price": 39.38,
-     "image": "https://tcgplayer-cdn.tcgplayer.com/product/483949_in_400x400.jpg",
-     "url": "https://www.tcgplayer.com/product/483949"
     },
     {
      "id": 483949,
@@ -7922,6 +7901,17 @@
      "price": 17.84,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/482337_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/482337"
+    },
+    {
+     "id": 485813,
+     "name": "Buggy (Alternate Art)",
+     "num": "OP02-058",
+     "rarity": "Rare",
+     "printing": null,
+     "variant": "alt",
+     "price": 16.36,
+     "image": "https://tcgplayer-cdn.tcgplayer.com/product/485813_in_400x400.jpg",
+     "url": "https://www.tcgplayer.com/product/485813"
     }
    ]
   },
@@ -7933,13 +7923,13 @@
    "pack": {
     "id": 450085,
     "name": "Romance Dawn - Booster Pack",
-    "market": 67.35,
+    "market": 67.23,
     "url": "https://www.tcgplayer.com/product/450085"
    },
    "sleevedPack": {
     "id": 531774,
     "name": "Romance Dawn - Sleeved Booster Pack",
-    "market": 130.77,
+    "market": 128.4,
     "url": "https://www.tcgplayer.com/product/531774"
    },
    "box": {
@@ -7948,7 +7938,7 @@
     "market": 4201.74,
     "url": "https://www.tcgplayer.com/product/450086"
    },
-   "cards": 155,
+   "cards": 158,
    "buckets": [
     {
      "rarity": "Secret Rare",
@@ -7966,7 +7956,7 @@
      "variant": "alt",
      "n": 8,
      "nPriced": 8,
-     "avg": 363.333,
+     "avg": 363.208,
      "median": 206.29,
      "max": 1220.24
     },
@@ -7976,7 +7966,7 @@
      "variant": "alt",
      "n": 6,
      "nPriced": 6,
-     "avg": 92.487,
+     "avg": 92.473,
      "median": 16.23,
      "max": 484.78
     },
@@ -7986,9 +7976,9 @@
      "variant": "alt",
      "n": 2,
      "nPriced": 2,
-     "avg": 87.21,
-     "median": 103.72,
-     "max": 103.72
+     "avg": 86.26,
+     "median": 101.82,
+     "max": 101.82
     },
     {
      "rarity": "Super Rare",
@@ -7996,8 +7986,8 @@
      "variant": "alt",
      "n": 10,
      "nPriced": 10,
-     "avg": 62.361,
-     "median": 23.31,
+     "avg": 61.839,
+     "median": 23.2,
      "max": 220.07
     },
     {
@@ -8026,9 +8016,9 @@
      "variant": "base",
      "n": 8,
      "nPriced": 8,
-     "avg": 1.254,
+     "avg": 1.255,
      "median": 0.38,
-     "max": 4.74
+     "max": 4.75
     },
     {
      "rarity": "Super Rare",
@@ -8036,9 +8026,9 @@
      "variant": "base",
      "n": 10,
      "nPriced": 10,
-     "avg": 1.014,
-     "median": 0.84,
-     "max": 2.46
+     "avg": 1.018,
+     "median": 0.83,
+     "max": 2.48
     },
     {
      "rarity": "Rare",
@@ -8046,9 +8036,9 @@
      "variant": "base",
      "n": 26,
      "nPriced": 26,
-     "avg": 0.348,
-     "median": 0.23,
-     "max": 2.57
+     "avg": 0.347,
+     "median": 0.22,
+     "max": 2.55
     },
     {
      "rarity": "Uncommon",
@@ -8056,8 +8046,8 @@
      "variant": "base",
      "n": 30,
      "nPriced": 30,
-     "avg": 0.256,
-     "median": 0.16,
+     "avg": 0.258,
+     "median": 0.17,
      "max": 1.79
     },
     {
@@ -8074,11 +8064,11 @@
      "rarity": "Common",
      "printing": "Normal",
      "variant": "base",
-     "n": 44,
-     "nPriced": 44,
-     "avg": 0.11,
+     "n": 47,
+     "nPriced": 47,
+     "avg": 0.116,
      "median": 0.1,
-     "max": 0.29
+     "max": 0.35
     }
    ],
    "top": [
@@ -8166,7 +8156,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "alt",
-     "price": 203.23,
+     "price": 199.94,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/453509_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/453509"
     },
@@ -8199,7 +8189,7 @@
      "rarity": "Secret Rare",
      "printing": null,
      "variant": "alt",
-     "price": 103.72,
+     "price": 101.82,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/454669_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/454669"
     },
@@ -8210,7 +8200,7 @@
      "rarity": "Leader",
      "printing": null,
      "variant": "alt",
-     "price": 75.34,
+     "price": 74.34,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/454623_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/454623"
     },
@@ -8221,7 +8211,7 @@
      "rarity": "Super Rare",
      "printing": null,
      "variant": "alt",
-     "price": 72.38,
+     "price": 70.9,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/454609_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/454609"
     },
