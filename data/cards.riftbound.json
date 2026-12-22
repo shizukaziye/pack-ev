@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:01:55.587Z",
+ "updated": "2026-12-22T18:59:40.613Z",
  "game": "riftbound",
  "sets": [
   {
@@ -22,10 +22,10 @@
    "box": {
     "id": 711365,
     "name": "Radiance - Booster Display",
-    "market": 90.65,
+    "market": 90.46,
     "url": "https://www.tcgplayer.com/product/711365"
    },
-   "cards": 342,
+   "cards": 340,
    "buckets": [
     {
      "rarity": "Showcase",
@@ -33,9 +33,9 @@
      "variant": "signature",
      "n": 15,
      "nPriced": 15,
-     "avg": 501.291,
+     "avg": 494.807,
      "median": 441.1,
-     "max": 1026.48
+     "max": 992.39
     },
     {
      "rarity": "Showcase",
@@ -53,8 +53,8 @@
      "variant": "overnumbered",
      "n": 16,
      "nPriced": 16,
-     "avg": 58.518,
-     "median": 44.18,
+     "avg": 58.341,
+     "median": 43.33,
      "max": 106.82
     },
     {
@@ -63,9 +63,9 @@
      "variant": "base",
      "n": 17,
      "nPriced": 17,
-     "avg": 5.325,
-     "median": 4.25,
-     "max": 13.79
+     "avg": 5.29,
+     "median": 4.17,
+     "max": 13.95
     },
     {
      "rarity": "Showcase",
@@ -73,9 +73,9 @@
      "variant": "alt",
      "n": 18,
      "nPriced": 18,
-     "avg": 3.073,
+     "avg": 3.046,
      "median": 1.63,
-     "max": 22.15
+     "max": 22.23
     },
     {
      "rarity": "Epic",
@@ -83,9 +83,9 @@
      "variant": "base",
      "n": 28,
      "nPriced": 28,
-     "avg": 1.974,
-     "median": 0.92,
-     "max": 16.39
+     "avg": 2,
+     "median": 0.97,
+     "max": 15.85
     },
     {
      "rarity": "Uncommon",
@@ -94,17 +94,17 @@
      "n": 46,
      "nPriced": 46,
      "avg": 0.509,
-     "median": 0.28,
-     "max": 4.81
+     "median": 0.27,
+     "max": 4.85
     },
     {
      "rarity": "Common",
      "printing": "Foil",
      "variant": "base",
-     "n": 50,
-     "nPriced": 50,
-     "avg": 0.254,
-     "median": 0.22,
+     "n": 49,
+     "nPriced": 49,
+     "avg": 0.252,
+     "median": 0.21,
      "max": 1.32
     },
     {
@@ -113,9 +113,9 @@
      "variant": "base",
      "n": 45,
      "nPriced": 45,
-     "avg": 0.145,
+     "avg": 0.148,
      "median": 0.12,
-     "max": 0.55
+     "max": 0.61
     },
     {
      "rarity": "Uncommon",
@@ -124,16 +124,16 @@
      "n": 46,
      "nPriced": 46,
      "avg": 0.095,
-     "median": 0.09,
-     "max": 0.4
+     "median": 0.08,
+     "max": 0.39
     },
     {
      "rarity": "Common",
      "printing": "Normal",
      "variant": "base",
-     "n": 60,
-     "nPriced": 60,
-     "avg": 0.066,
+     "n": 59,
+     "nPriced": 59,
+     "avg": 0.065,
      "median": 0.06,
      "max": 0.15
     }
@@ -146,7 +146,7 @@
      "rarity": "Showcase",
      "printing": "Foil",
      "variant": "signature",
-     "price": 1026.48,
+     "price": 992.39,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/724654_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/724654"
     },
@@ -157,7 +157,7 @@
      "rarity": "Showcase",
      "printing": "Foil",
      "variant": "signature",
-     "price": 899.87,
+     "price": 861.95,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/724642_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/724642"
     },
@@ -195,17 +195,6 @@
      "url": "https://www.tcgplayer.com/product/724651"
     },
     {
-     "id": 724659,
-     "name": "Kayn, Unleashed (Heartsteel Signature)",
-     "num": "182*/167",
-     "rarity": "Showcase",
-     "printing": "Foil",
-     "variant": "signature",
-     "price": 476.75,
-     "image": "https://tcgplayer-cdn.tcgplayer.com/product/724659_in_400x400.jpg",
-     "url": "https://www.tcgplayer.com/product/724659"
-    },
-    {
      "id": 724653,
      "name": "Orianna, Lady of Clockwork (Signature)",
      "num": "171*/167",
@@ -215,6 +204,17 @@
      "price": 476.41,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/724653_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/724653"
+    },
+    {
+     "id": 724659,
+     "name": "Kayn, Unleashed (Heartsteel Signature)",
+     "num": "182*/167",
+     "rarity": "Showcase",
+     "printing": "Foil",
+     "variant": "signature",
+     "price": 451.5,
+     "image": "https://tcgplayer-cdn.tcgplayer.com/product/724659_in_400x400.jpg",
+     "url": "https://www.tcgplayer.com/product/724659"
     },
     {
      "id": 724658,
@@ -326,10 +326,10 @@
    "box": {
     "id": 693380,
     "name": "Vendetta - Booster Display",
-    "market": 104.29,
+    "market": 104.07,
     "url": "https://www.tcgplayer.com/product/693380"
    },
-   "cards": 359,
+   "cards": 358,
    "buckets": [
     {
      "rarity": "Showcase",
@@ -337,18 +337,18 @@
      "variant": "signature",
      "n": 9,
      "nPriced": 9,
-     "avg": 932.82,
-     "median": 842.82,
+     "avg": 930.22,
+     "median": 819.42,
      "max": 3017.71
     },
     {
      "rarity": "Showcase",
      "printing": "Foil",
      "variant": "overnumbered",
-     "n": 32,
-     "nPriced": 32,
-     "avg": 71.311,
-     "median": 51.82,
+     "n": 31,
+     "nPriced": 31,
+     "avg": 72.397,
+     "median": 51.35,
      "max": 310.38
     },
     {
@@ -357,9 +357,9 @@
      "variant": "base",
      "n": 12,
      "nPriced": 12,
-     "avg": 13.253,
-     "median": 9.2,
-     "max": 61.85
+     "avg": 13.236,
+     "median": 9.22,
+     "max": 61.81
     },
     {
      "rarity": "Promo",
@@ -367,9 +367,9 @@
      "variant": "base",
      "n": 1,
      "nPriced": 1,
-     "avg": 7.06,
-     "median": 7.06,
-     "max": 7.06
+     "avg": 6.84,
+     "median": 6.84,
+     "max": 6.84
     },
     {
      "rarity": "Epic",
@@ -377,9 +377,9 @@
      "variant": "base",
      "n": 27,
      "nPriced": 27,
-     "avg": 2.293,
-     "median": 0.44,
-     "max": 23.9456
+     "avg": 2.29,
+     "median": 0.48,
+     "max": 24.45
     },
     {
      "rarity": "Showcase",
@@ -387,9 +387,9 @@
      "variant": "alt",
      "n": 16,
      "nPriced": 16,
-     "avg": 1.796,
+     "avg": 1.795,
      "median": 1.23,
-     "max": 6.66
+     "max": 6.65
     },
     {
      "rarity": "Common",
@@ -397,9 +397,9 @@
      "variant": "base",
      "n": 58,
      "nPriced": 58,
-     "avg": 1.362,
-     "median": 0.21,
-     "max": 15.18
+     "avg": 1.354,
+     "median": 0.2,
+     "max": 15.03
     },
     {
      "rarity": "Epic",
@@ -407,9 +407,9 @@
      "variant": "alt",
      "n": 1,
      "nPriced": 1,
-     "avg": 1.21,
-     "median": 1.21,
-     "max": 1.21
+     "avg": 1.2,
+     "median": 1.2,
+     "max": 1.2
     },
     {
      "rarity": "Rare",
@@ -417,9 +417,9 @@
      "variant": "alt",
      "n": 1,
      "nPriced": 1,
-     "avg": 0.81,
-     "median": 0.81,
-     "max": 0.81
+     "avg": 0.79,
+     "median": 0.79,
+     "max": 0.79
     },
     {
      "rarity": "Common",
@@ -427,9 +427,9 @@
      "variant": "base",
      "n": 65,
      "nPriced": 65,
-     "avg": 0.629,
+     "avg": 0.621,
      "median": 0.05,
-     "max": 15.18
+     "max": 15.03
     },
     {
      "rarity": "Uncommon",
@@ -437,9 +437,9 @@
      "variant": "base",
      "n": 46,
      "nPriced": 46,
-     "avg": 0.369,
+     "avg": 0.377,
      "median": 0.26,
-     "max": 4.43
+     "max": 4.78
     },
     {
      "rarity": "Rare",
@@ -447,9 +447,9 @@
      "variant": "base",
      "n": 45,
      "nPriced": 45,
-     "avg": 0.187,
+     "avg": 0.185,
      "median": 0.14,
-     "max": 0.71
+     "max": 0.78
     },
     {
      "rarity": "Uncommon",
@@ -457,9 +457,9 @@
      "variant": "base",
      "n": 46,
      "nPriced": 46,
-     "avg": 0.082,
+     "avg": 0.078,
      "median": 0.07,
-     "max": 0.29
+     "max": 0.24
     }
    ],
    "top": [
@@ -514,7 +514,7 @@
      "rarity": "Showcase",
      "printing": "Foil",
      "variant": "signature",
-     "price": 842.82,
+     "price": 819.42,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/709667_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/709667"
     },
@@ -580,7 +580,7 @@
      "rarity": "Showcase",
      "printing": "Foil",
      "variant": "overnumbered",
-     "price": 145.53,
+     "price": 144.24,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/707626_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/707626"
     },
@@ -591,7 +591,7 @@
      "rarity": "Showcase",
      "printing": "Foil",
      "variant": "overnumbered",
-     "price": 142.4,
+     "price": 142.12,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/707650_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/707650"
     },
@@ -602,7 +602,7 @@
      "rarity": "Showcase",
      "printing": "Foil",
      "variant": "overnumbered",
-     "price": 140.26,
+     "price": 140.5,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/706091_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/706091"
     },
@@ -613,7 +613,7 @@
      "rarity": "Showcase",
      "printing": "Foil",
      "variant": "overnumbered",
-     "price": 121.97,
+     "price": 121.66,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/706059_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/706059"
     },
@@ -624,7 +624,7 @@
      "rarity": "Showcase",
      "printing": "Foil",
      "variant": "overnumbered",
-     "price": 119.15,
+     "price": 119.31,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/706033_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/706033"
     }
@@ -650,10 +650,10 @@
    "box": {
     "id": 678150,
     "name": "Unleashed - Booster Display",
-    "market": 159.19,
+    "market": 158.99,
     "url": "https://www.tcgplayer.com/product/678150"
    },
-   "cards": 439,
+   "cards": 440,
    "buckets": [
     {
      "rarity": "Showcase",
@@ -679,10 +679,10 @@
      "rarity": "Showcase",
      "printing": "Foil",
      "variant": "overnumbered",
-     "n": 17,
-     "nPriced": 17,
-     "avg": 92.613,
-     "median": 81.03,
+     "n": 19,
+     "nPriced": 19,
+     "avg": 90.104,
+     "median": 80.76,
      "max": 176.32
     },
     {
@@ -691,19 +691,19 @@
      "variant": "alt",
      "n": 30,
      "nPriced": 30,
-     "avg": 10.83,
-     "median": 3.69,
-     "max": 57.97
+     "avg": 10.795,
+     "median": 3.91,
+     "max": 57.72
     },
     {
      "rarity": "Epic",
      "printing": "Foil",
      "variant": "base",
-     "n": 36,
-     "nPriced": 36,
-     "avg": 6.908,
-     "median": 1.06,
-     "max": 47.48
+     "n": 37,
+     "nPriced": 37,
+     "avg": 6.633,
+     "median": 1.03,
+     "max": 47.46
     },
     {
      "rarity": "Promo",
@@ -711,9 +711,9 @@
      "variant": "base",
      "n": 12,
      "nPriced": 12,
-     "avg": 5.755,
-     "median": 5.8,
-     "max": 9.44
+     "avg": 6.018,
+     "median": 6.34,
+     "max": 9.45
     },
     {
      "rarity": "Showcase",
@@ -721,9 +721,9 @@
      "variant": "base",
      "n": 6,
      "nPriced": 6,
-     "avg": 5.285,
-     "median": 4.56,
-     "max": 9.15
+     "avg": 5.26,
+     "median": 4.42,
+     "max": 9.03
     },
     {
      "rarity": "Uncommon",
@@ -731,9 +731,9 @@
      "variant": "base",
      "n": 63,
      "nPriced": 63,
-     "avg": 0.551,
+     "avg": 0.552,
      "median": 0.24,
-     "max": 8.96
+     "max": 8.84
     },
     {
      "rarity": "Rare",
@@ -741,19 +741,19 @@
      "variant": "base",
      "n": 60,
      "nPriced": 60,
-     "avg": 0.538,
+     "avg": 0.524,
      "median": 0.18,
-     "max": 5.02
+     "max": 4.23
     },
     {
      "rarity": "Common",
      "printing": "Foil",
      "variant": "base",
-     "n": 63,
-     "nPriced": 63,
+     "n": 62,
+     "nPriced": 62,
      "avg": 0.223,
      "median": 0.19,
-     "max": 1
+     "max": 0.99
     },
     {
      "rarity": "Uncommon",
@@ -761,9 +761,9 @@
      "variant": "base",
      "n": 63,
      "nPriced": 63,
-     "avg": 0.186,
+     "avg": 0.178,
      "median": 0.1,
-     "max": 4.27
+     "max": 3.91
     },
     {
      "rarity": "None",
@@ -771,7 +771,7 @@
      "variant": "base",
      "n": 10,
      "nPriced": 10,
-     "avg": 0.107,
+     "avg": 0.108,
      "median": 0.1,
      "max": 0.16
     },
@@ -779,11 +779,11 @@
      "rarity": "Common",
      "printing": "Normal",
      "variant": "base",
-     "n": 66,
-     "nPriced": 66,
-     "avg": 0.07,
+     "n": 65,
+     "nPriced": 65,
+     "avg": 0.071,
      "median": 0.06,
-     "max": 0.2
+     "max": 0.18
     }
    ],
    "top": [
@@ -948,7 +948,7 @@
      "rarity": "Showcase",
      "printing": "Foil",
      "variant": "overnumbered",
-     "price": 171.53,
+     "price": 172.8,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/684505_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/684505"
     }
@@ -962,7 +962,7 @@
    "pack": {
     "id": 661954,
     "name": "Spiritforged - Booster Pack",
-    "market": 7.13,
+    "market": 7.09,
     "url": "https://www.tcgplayer.com/product/661954"
    },
    "sleevedPack": {
@@ -974,10 +974,10 @@
    "box": {
     "id": 661934,
     "name": "Spiritforged - Booster Display",
-    "market": 156.01,
+    "market": 156.87,
     "url": "https://www.tcgplayer.com/product/661934"
    },
-   "cards": 432,
+   "cards": 433,
    "buckets": [
     {
      "rarity": "Showcase",
@@ -985,9 +985,9 @@
      "variant": "signature",
      "n": 12,
      "nPriced": 12,
-     "avg": 1169.667,
+     "avg": 1151.607,
      "median": 619.39,
-     "max": 5708.2
+     "max": 5499.88
     },
     {
      "rarity": "Showcase",
@@ -995,19 +995,19 @@
      "variant": "overnumbered",
      "n": 30,
      "nPriced": 30,
-     "avg": 79.418,
-     "median": 46.46,
+     "avg": 79.5,
+     "median": 46.42,
      "max": 516.88
     },
     {
      "rarity": "Promo",
      "printing": "Foil",
      "variant": "base",
-     "n": 6,
-     "nPriced": 6,
-     "avg": 9.377,
-     "median": 11.07,
-     "max": 12.36
+     "n": 5,
+     "nPriced": 5,
+     "avg": 9.326,
+     "median": 10.99,
+     "max": 12.42
     },
     {
      "rarity": "Epic",
@@ -1015,9 +1015,9 @@
      "variant": "base",
      "n": 38,
      "nPriced": 38,
-     "avg": 3.653,
-     "median": 1.46,
-     "max": 27.62
+     "avg": 3.629,
+     "median": 1.49,
+     "max": 26.83
     },
     {
      "rarity": "Showcase",
@@ -1025,9 +1025,9 @@
      "variant": "alt",
      "n": 24,
      "nPriced": 24,
-     "avg": 3.113,
-     "median": 1.16,
-     "max": 29.88
+     "avg": 3.134,
+     "median": 1.14,
+     "max": 29.92
     },
     {
      "rarity": "Showcase",
@@ -1035,19 +1035,19 @@
      "variant": "base",
      "n": 6,
      "nPriced": 6,
-     "avg": 3.048,
-     "median": 3.21,
-     "max": 4.23
+     "avg": 2.973,
+     "median": 3.22,
+     "max": 4.24
     },
     {
      "rarity": "Uncommon",
      "printing": "Foil",
      "variant": "base",
-     "n": 63,
-     "nPriced": 63,
-     "avg": 0.614,
-     "median": 0.28,
-     "max": 5.53
+     "n": 64,
+     "nPriced": 64,
+     "avg": 0.604,
+     "median": 0.29,
+     "max": 5.51
     },
     {
      "rarity": "Rare",
@@ -1055,9 +1055,9 @@
      "variant": "base",
      "n": 60,
      "nPriced": 60,
-     "avg": 0.484,
-     "median": 0.16,
-     "max": 4.31
+     "avg": 0.473,
+     "median": 0.17,
+     "max": 3.97
     },
     {
      "rarity": "Common",
@@ -1067,17 +1067,17 @@
      "nPriced": 60,
      "avg": 0.238,
      "median": 0.2,
-     "max": 1.67
+     "max": 1.71
     },
     {
      "rarity": "Uncommon",
      "printing": "Normal",
      "variant": "base",
-     "n": 63,
-     "nPriced": 63,
-     "avg": 0.162,
-     "median": 0.12,
-     "max": 0.88
+     "n": 64,
+     "nPriced": 64,
+     "avg": 0.155,
+     "median": 0.11,
+     "max": 0.7
     },
     {
      "rarity": "Common",
@@ -1085,7 +1085,7 @@
      "variant": "base",
      "n": 70,
      "nPriced": 70,
-     "avg": 0.084,
+     "avg": 0.082,
      "median": 0.07,
      "max": 0.37
     }
@@ -1098,7 +1098,7 @@
      "rarity": "Showcase",
      "printing": "Foil",
      "variant": "signature",
-     "price": 5708.2,
+     "price": 5499.88,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/664913_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/664913"
     },
@@ -1120,7 +1120,7 @@
      "rarity": "Showcase",
      "printing": "Foil",
      "variant": "signature",
-     "price": 1334.54,
+     "price": 1326.13,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/664938_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/664938"
     },
@@ -1241,7 +1241,7 @@
      "rarity": "Showcase",
      "printing": "Foil",
      "variant": "overnumbered",
-     "price": 229.69,
+     "price": 232.79,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/664929_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/664929"
     },
@@ -1272,16 +1272,16 @@
    "sleevedPack": {
     "id": 635459,
     "name": "Origins - Sleeved Booster Pack",
-    "market": 14.34,
+    "market": 14.42,
     "url": "https://www.tcgplayer.com/product/635459"
    },
    "box": {
     "id": 635368,
     "name": "Origins - Booster Display",
-    "market": 143.64,
+    "market": 139.85,
     "url": "https://www.tcgplayer.com/product/635368"
    },
-   "cards": 524,
+   "cards": 522,
    "buckets": [
     {
      "rarity": "Showcase",
@@ -1289,7 +1289,7 @@
      "variant": "signature",
      "n": 12,
      "nPriced": 12,
-     "avg": 1558.475,
+     "avg": 1560.208,
      "median": 1223.11,
      "max": 4330.77
     },
@@ -1299,9 +1299,9 @@
      "variant": "overnumbered",
      "n": 12,
      "nPriced": 12,
-     "avg": 82.728,
-     "median": 70.54,
-     "max": 203.88
+     "avg": 82.753,
+     "median": 70.26,
+     "max": 203.92
     },
     {
      "rarity": "Epic",
@@ -1309,9 +1309,9 @@
      "variant": "base",
      "n": 42,
      "nPriced": 42,
-     "avg": 5.746,
-     "median": 1.86,
-     "max": 49.2484
+     "avg": 5.719,
+     "median": 1.8,
+     "max": 49.28
     },
     {
      "rarity": "Showcase",
@@ -1319,9 +1319,9 @@
      "variant": "alt",
      "n": 24,
      "nPriced": 24,
-     "avg": 3.891,
+     "avg": 3.849,
      "median": 1.66,
-     "max": 49.09
+     "max": 48.11
     },
     {
      "rarity": "Promo",
@@ -1329,9 +1329,9 @@
      "variant": "base",
      "n": 6,
      "nPriced": 6,
-     "avg": 3.36,
+     "avg": 3.353,
      "median": 3.65,
-     "max": 4.91
+     "max": 4.86
     },
     {
      "rarity": "Showcase",
@@ -1339,17 +1339,17 @@
      "variant": "base",
      "n": 6,
      "nPriced": 6,
-     "avg": 2.509,
+     "avg": 2.512,
      "median": 2.96,
-     "max": 3.42
+     "max": 3.44
     },
     {
      "rarity": "Uncommon",
      "printing": "Foil",
      "variant": "base",
-     "n": 84,
-     "nPriced": 84,
-     "avg": 0.811,
+     "n": 83,
+     "nPriced": 83,
+     "avg": 0.812,
      "median": 0.39,
      "max": 4.38
     },
@@ -1359,9 +1359,9 @@
      "variant": "base",
      "n": 84,
      "nPriced": 84,
-     "avg": 0.696,
+     "avg": 0.662,
      "median": 0.23,
-     "max": 16.52
+     "max": 15.43
     },
     {
      "rarity": "Common",
@@ -1369,19 +1369,19 @@
      "variant": "base",
      "n": 81,
      "nPriced": 81,
-     "avg": 0.572,
-     "median": 0.24,
+     "avg": 0.565,
+     "median": 0.23,
      "max": 5.59
     },
     {
      "rarity": "Uncommon",
      "printing": "Normal",
      "variant": "base",
-     "n": 84,
-     "nPriced": 84,
-     "avg": 0.203,
+     "n": 83,
+     "nPriced": 83,
+     "avg": 0.205,
      "median": 0.14,
-     "max": 2.2
+     "max": 2.14
     },
     {
      "rarity": "Common",
@@ -1389,9 +1389,9 @@
      "variant": "base",
      "n": 89,
      "nPriced": 89,
-     "avg": 0.125,
+     "avg": 0.121,
      "median": 0.1,
-     "max": 1.1
+     "max": 1.03
     }
    ],
    "top": [
@@ -1462,6 +1462,17 @@
      "url": "https://www.tcgplayer.com/product/653110"
     },
     {
+     "id": 653106,
+     "name": "Yasuo, Unforgiven (Signature)",
+     "num": "305*/298",
+     "rarity": "Showcase",
+     "printing": "Foil",
+     "variant": "signature",
+     "price": 939.14,
+     "image": "https://tcgplayer-cdn.tcgplayer.com/product/653106_in_400x400.jpg",
+     "url": "https://www.tcgplayer.com/product/653106"
+    },
+    {
      "id": 653108,
      "name": "Leona, Radiant Dawn (Signature)",
      "num": "306*/298",
@@ -1471,17 +1482,6 @@
      "price": 922.38,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/653108_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/653108"
-    },
-    {
-     "id": 653106,
-     "name": "Yasuo, Unforgiven (Signature)",
-     "num": "305*/298",
-     "rarity": "Showcase",
-     "printing": "Foil",
-     "variant": "signature",
-     "price": 914.07,
-     "image": "https://tcgplayer-cdn.tcgplayer.com/product/653106_in_400x400.jpg",
-     "url": "https://www.tcgplayer.com/product/653106"
     },
     {
      "id": 653096,
@@ -1501,7 +1501,7 @@
      "rarity": "Showcase",
      "printing": "Foil",
      "variant": "signature",
-     "price": 706.83,
+     "price": 702.56,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/653116_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/653116"
     },
@@ -1534,7 +1534,7 @@
      "rarity": "Showcase",
      "printing": "Foil",
      "variant": "overnumbered",
-     "price": 203.88,
+     "price": 203.92,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/653101_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/653101"
     },
@@ -1545,7 +1545,7 @@
      "rarity": "Showcase",
      "printing": "Foil",
      "variant": "overnumbered",
-     "price": 190.38,
+     "price": 189.92,
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/653093_in_400x400.jpg",
      "url": "https://www.tcgplayer.com/product/653093"
     },
